@@ -1,0 +1,9 @@
+2024 çalışma: https://doi.org/10.1007/s00348-024-03814-z
+Orijinal model, veri ve örnek kod: https://static-content.springer.com/esm/art:10.1007%2Fs00348-024-03814-z/MediaObjects/348_2024_3814_MOESM2_ESM.zip
+PSI kaynak: https://doi.org/10.5281/zenodo.19232160
+Ham PLIF: https://zenodo.org/api/records/19232160/files/EXP_1_35_Plif.zip/content
+Arka plan: https://zenodo.org/api/records/19232160/files/EXP_1_35_Bkg.zip/content
+Koşullar: https://zenodo.org/api/records/19232160/files/Exp_conditions_database.csv/content
+BLASTNet: https://blastnet.github.io/premixed_slot_flame_h2air
+Tam φ=0,5 veri arşivi: https://api.kaggle.com/v1/datasets/download/blastnet/premixed-flame-slot-burner-dns-h2air-phi05?datasetVersionNumber=1
+PSI verileri ve işlenmiş çıktılar: Paul Scherrer Institute, CC BY-SA 4.0.

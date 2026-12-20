@@ -1,0 +1,7 @@
+FAZ 1 — TESLİM PAKETİ
+Önce Faz1_Teslim_Raporu.docx belgesini okuyun.
+baseline/: 2024 modelinin kodu, sonuçları, veri bölümleri ve tahmin maskeleri.
+psi/: gerçek PSI görüntü hazırlama kodu, kalite kontrol ve kare kayıtları. 34 deneyin büyük PNG arşivleri ayrı teslim klasöründedir.
+overlap/: 2024 ve PSI veri karşılaştırma kayıtları.
+dns_full/: BLASTNet tam arşiv doğrulama kayıtları ve yeniden üretim kodları; 15 alanın NPZ kesitleri ayrı BLASTNet paketi olarak teslim edilir.
+Ham arşivleri yeniden indirmek için KAYNAKLAR.txt dosyasındaki resmi kaynaklara başvurun.

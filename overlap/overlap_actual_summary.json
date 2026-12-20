@@ -1,0 +1,85 @@
+{
+  "PLIF_MD5": "cc575dd110b4e8c7688504ee5c5bff03",
+  "record_count": 35,
+  "pairs": [
+    {
+      "FL": "FL144",
+      "EXP": 16,
+      "expected_geometry_128px": [
+        93,
+        47
+      ],
+      "targeted": {
+        "target_frames": 14,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 210,
+        "target_best_ncc": 0.7780645489692688,
+        "control_best_ncc": 0.7267128825187683,
+        "target_median_best_ncc": 0.5831635296344757
+      },
+      "scale": {
+        "target_frames": 14,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 210,
+        "target_best_ncc": 0.5535585284233093,
+        "control_best_ncc": 0.5626034736633301,
+        "target_median_best_ncc": 0.5006540566682816
+      }
+    },
+    {
+      "FL": "FL174",
+      "EXP": 25,
+      "expected_geometry_128px": [
+        91,
+        46
+      ],
+      "targeted": {
+        "target_frames": 10,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 170,
+        "target_best_ncc": 0.6807873845100403,
+        "control_best_ncc": 0.7165690064430237,
+        "target_median_best_ncc": 0.629936009645462
+      },
+      "scale": {
+        "target_frames": 10,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 170,
+        "target_best_ncc": 0.5523478984832764,
+        "control_best_ncc": 0.5514943599700928,
+        "target_median_best_ncc": 0.4834545850753784
+      }
+    },
+    {
+      "FL": "FL218",
+      "EXP": 4,
+      "expected_geometry_128px": [
+        107,
+        53
+      ],
+      "targeted": {
+        "target_frames": 16,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 230,
+        "target_best_ncc": 0.6946254968643188,
+        "control_best_ncc": 0.6696510910987854,
+        "target_median_best_ncc": 0.6338108479976654
+      },
+      "scale": {
+        "target_frames": 16,
+        "control_frames": 7,
+        "reference_pngs": 10,
+        "comparison_count": 230,
+        "target_best_ncc": 0.6372817158699036,
+        "control_best_ncc": 0.642501175403595,
+        "target_median_best_ncc": 0.5939608216285706
+      }
+    }
+  ],
+  "same_frame_matches_verified": 0
+}

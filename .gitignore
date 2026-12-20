@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.part
+supplement.zip
+EXP_1_35_Plif.zip
+EXP_1_35_Bkg.zip
+blastnet_phi05.zip
+psi/processed/EXP_*.zip
+dns_full/BLASTNet_phi05_15_alan_merkez_kesitler.npz

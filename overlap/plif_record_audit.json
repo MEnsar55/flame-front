@@ -1,0 +1,391 @@
+{
+  "md5": "cc575dd110b4e8c7688504ee5c5bff03",
+  "record_count": 35,
+  "records": {
+    "1": {
+      "member": "EXP_1_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "29213d1365f9d13103e911490dfd4cece388c1afecff1ba75c14bf07f22fbb0f",
+      "possible_provenance_lines": [
+        "Record Date: 30.01.2023 Time: 16:52:17",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "2": {
+      "member": "EXP_2_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "110bab20a90dcab9fb3bb2c3bdc5ab72626154674e2ca763449d1f80e4c1f8cc",
+      "possible_provenance_lines": [
+        "Record Date: 30.01.2023 Time: 17:10:28",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "3": {
+      "member": "EXP_3_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "bdd8f3885a3656732866fcc1bbce58ef7250a59cd4a392e84cd690d6e341e3a1",
+      "possible_provenance_lines": [
+        "Record Date: 03.03.2023 Time: 13:44:37",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "4": {
+      "member": "EXP_4_Plif/Plif.rec",
+      "bytes": 1026,
+      "sha256": "d27e694f39052633cef907d61c9c09ff10a4ce6e121b1d16f13ca2344eed3087",
+      "possible_provenance_lines": [
+        "Record Date: 06.03.2023 Time: 10:26:37",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "5": {
+      "member": "EXP_5_Plif/Plif.rec",
+      "bytes": 1031,
+      "sha256": "07dd89973ad6c321767d97f5d023f2dca7316e6fc7ffb8de9423ea5734bfb444",
+      "possible_provenance_lines": [
+        "Record Date: 13.03.2023 Time: 11:53:16",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "6": {
+      "member": "EXP_6_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "8d9368410d9395ec83ce986d1415f96e44bc7f63b6597aa43c55210410244df4",
+      "possible_provenance_lines": [
+        "Record Date: 13.03.2023 Time: 12:11:59",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "7": {
+      "member": "EXP_7_Plif/Plif.rec",
+      "bytes": 1028,
+      "sha256": "655ec680459ac9bba159df0202c7fcb66ee6ad452c172dc7735913cb43b8c414",
+      "possible_provenance_lines": [
+        "Record Date: 13.03.2023 Time: 13:13:41",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "8": {
+      "member": "EXP_8_Plif/Plif.rec",
+      "bytes": 1032,
+      "sha256": "49786bf7bf323e60f0caf8345a66857a71320535097fd2bf17f4d87ed7d7ae0d",
+      "possible_provenance_lines": [
+        "Record Date: 13.03.2023 Time: 14:14:09",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/192-735"
+      ]
+    },
+    "9": {
+      "member": "EXP_9_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "aa90b15f5621135c84b06127f51cb5ce7e59686899ec216a66b37d143daa7c5d",
+      "possible_provenance_lines": [
+        "Record Date: 22.03.2023 Time: 14:53:33",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/224-735"
+      ]
+    },
+    "10": {
+      "member": "EXP_10_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "04378b7cf615960dd62a8dbff93fc6df2d84b5039b38ba67b8adcf0e4d1d99c1",
+      "possible_provenance_lines": [
+        "Record Date: 24.03.2023 Time: 12:29:57",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/224-735"
+      ]
+    },
+    "11": {
+      "member": "EXP_11_Plif/Plif.rec",
+      "bytes": 1031,
+      "sha256": "92c4f07ce50ea342facb760ae428c1d61e2e7b32961692296b8c2630b5e4b4b5",
+      "possible_provenance_lines": [
+        "Record Date: 24.03.2023 Time: 13:28:21",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1183/224-735"
+      ]
+    },
+    "12": {
+      "member": "EXP_12_Plif/Plif.rec",
+      "bytes": 1028,
+      "sha256": "4fc8c3abbdd7ab2053c136b141d8b4efe3eab9342b1c6516ea1614ee9c849402",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 10:59:17",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "13": {
+      "member": "EXP_13_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "6a061dc5617d713f692e982a796ba5bc9f2e93fa375abd3bc16360fcbb9c8413",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 11:03:58",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "14": {
+      "member": "EXP_14_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "115b4e6fbbf635e13f0257fea198ae9cf7d1f845fb571001e1c849953cec8433",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 11:08:10",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "15": {
+      "member": "EXP_15_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "5408a44571122e56dd1cda04831c8a081d9c4a9c4746d024dfcce768855b963c",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 11:15:08",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "16": {
+      "member": "EXP_16_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "039a39561394ab29393e5549350f452c48d35b1cd4d302e59cfb9f6bbaf407a3",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 11:32:29",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "17": {
+      "member": "EXP_17_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "946e40c53d5adacdb639bdd36c5bd2287b230d260cf0df77a31df36b0ae832ae",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 11:51:19",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "18": {
+      "member": "EXP_18_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "335ae015d0ddc348afd846414897db0a4835b12cbff879357b0d6081bf38e2b3",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 13:18:06",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "19": {
+      "member": "EXP_19_Plif/Plif.rec",
+      "bytes": 1032,
+      "sha256": "4d48750ed5a265f809cb86bd68a17468e561691c29f4829237322ca57b3fc3d4",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 13:34:27",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "20": {
+      "member": "EXP_20_Plif/Plif.rec",
+      "bytes": 1033,
+      "sha256": "d5f33eeb75d29af3b6489392a014695f7520bcf9a07df3ea2215e5975ca1f643",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 13:41:11",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "21": {
+      "member": "EXP_21_Plif/Plif.rec",
+      "bytes": 1032,
+      "sha256": "896e39d6f071f50c126e4efb988961462ca37f5bf4a38bb6cef0971a0544c263",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 13:45:12",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "22": {
+      "member": "EXP_22_Plif/Plif.rec",
+      "bytes": 1033,
+      "sha256": "fe87f10d1755852a12154623201057c68f9b0a6bf3722943f8fa46d88801f072",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 13:53:03",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "23": {
+      "member": "EXP_23_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "b33ad66870b9556287f21f5027536431a5ccd89a4fd30ba42eea7d2d77996126",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 14:09:04",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "24": {
+      "member": "EXP_24_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "d77a452ebc6980e2776223bceb36d3b1efa31d064c1f7889d1fa2734a855d1e0",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 14:16:39",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "25": {
+      "member": "EXP_25_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "9eb79385906dd6e9ef2317a4d3ddd490627a6b2afde932c97e252d0e9b48943b",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 14:23:13",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "26": {
+      "member": "EXP_26_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "a455e80b9173ed87289e6c37c747115ce7e158d5ece26fca0708546e4f04f1d2",
+      "possible_provenance_lines": [
+        "Record Date: 31.10.2023 Time: 14:27:20",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "27": {
+      "member": "EXP_27_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "99c622de919e557cc486722e674d062bb50d7fad8a5f733cf099e174301f0c0b",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 09:51:54",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "28": {
+      "member": "EXP_28_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "75432f4135a4346795bf31e88119d871ac5b716830e3df4eb85bdc4d330d12b5",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 09:55:46",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "29": {
+      "member": "EXP_29_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "f2814a0d81ee66ae965d443403ce592b0a8ad9b9116d94260d680cb68c0601bb",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 10:05:25",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "30": {
+      "member": "EXP_30_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "4da7f78a83e3c5c17079f0f52f30eabacfd01669b259c7dc44e58a9d05042558",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 10:28:27",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "31": {
+      "member": "EXP_31_Plif/Plif.rec",
+      "bytes": 1029,
+      "sha256": "9369ff6d50fa1fb4b92ea5ddc2ca4bcdcaa67f9a2ad30b4d0e765383265e110f",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 10:32:14",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "32": {
+      "member": "EXP_32_Plif/Plif.rec",
+      "bytes": 1031,
+      "sha256": "98df127195e91b1b03a5c125d211117b4be33b118d59dc3849f7b3129f71295f",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 10:54:51",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "33": {
+      "member": "EXP_33_Plif/Plif.rec",
+      "bytes": 1032,
+      "sha256": "90f1728ca38f1a7bd7860bd39e30c403f48e1af9fb7a1be74bc9bfc67d8f7639",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 11:32:46",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "34": {
+      "member": "EXP_34_Plif/Plif.rec",
+      "bytes": 1030,
+      "sha256": "2bef2297fdb95df1abd6ae54a1d1f198356e73b6611a0990e20f592be02c5d49",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 12:16:04",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    },
+    "35": {
+      "member": "EXP_35_Plif/Plif.rec",
+      "bytes": 1032,
+      "sha256": "9037e0fc29f97404aa520ff22f470ad9f61af69d581575fddb22ffb8b72ac64b",
+      "possible_provenance_lines": [
+        "Record Date: 07.11.2023 Time: 12:29:17",
+        "Camera Settings",
+        "Camera Mode             :  Single Trigger",
+        "ROI horz./vert.         :  0-1151/192-735"
+      ]
+    }
+  }
+}

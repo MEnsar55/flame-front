@@ -1,0 +1,211 @@
+fl,exp,h2_pct_fl,p_bar_fl,phi_fl,preheat_c_fl,vel_mps_fl,h2_pct_exp,p_bar_exp,phi_exp,preheat_c_exp,vel_mps_exp,mismatches,exact_conditions
+FL138,1,60,2.5,0.5,350,40,95,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL139,1,70,2.49,0.5,350,40,95,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,1,80,5,0.5,350,40,95,5,0.4,300,40,h2_pct phi preheat_c,False
+FL146,1,60,7.5,0.5,350,40,95,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,1,90,2.5,0.5,250,40,95,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL218,1,100,1,0.5,300,40,95,5,0.4,300,40,h2_pct p_bar phi,False
+FL138,2,60,2.5,0.5,350,40,100,2.5,0.4,300,40,h2_pct phi preheat_c,False
+FL139,2,70,2.49,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,2,80,5,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL146,2,60,7.5,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,2,90,2.5,0.5,250,40,100,2.5,0.4,300,40,h2_pct phi preheat_c,False
+FL218,2,100,1,0.5,300,40,100,2.5,0.4,300,40,p_bar phi,False
+FL138,3,60,2.5,0.5,350,40,85,5,0.475,300,40,h2_pct p_bar phi preheat_c,False
+FL139,3,70,2.49,0.5,350,40,85,5,0.475,300,40,h2_pct p_bar phi preheat_c,False
+FL144,3,80,5,0.5,350,40,85,5,0.475,300,40,h2_pct phi preheat_c,False
+FL146,3,60,7.5,0.5,350,40,85,5,0.475,300,40,h2_pct p_bar phi preheat_c,False
+FL174,3,90,2.5,0.5,250,40,85,5,0.475,300,40,h2_pct p_bar phi preheat_c,False
+FL218,3,100,1,0.5,300,40,85,5,0.475,300,40,h2_pct p_bar phi,False
+FL138,4,60,2.5,0.5,350,40,100,1,0.4,281,40,h2_pct p_bar phi preheat_c,False
+FL139,4,70,2.49,0.5,350,40,100,1,0.4,281,40,h2_pct p_bar phi preheat_c,False
+FL144,4,80,5,0.5,350,40,100,1,0.4,281,40,h2_pct p_bar phi preheat_c,False
+FL146,4,60,7.5,0.5,350,40,100,1,0.4,281,40,h2_pct p_bar phi preheat_c,False
+FL174,4,90,2.5,0.5,250,40,100,1,0.4,281,40,h2_pct p_bar phi preheat_c,False
+FL218,4,100,1,0.5,300,40,100,1,0.4,281,40,phi preheat_c,False
+FL138,5,60,2.5,0.5,350,40,85,7.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL139,5,70,2.49,0.5,350,40,85,7.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,5,80,5,0.5,350,40,85,7.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL146,5,60,7.5,0.5,350,40,85,7.5,0.4,300,40,h2_pct phi preheat_c,False
+FL174,5,90,2.5,0.5,250,40,85,7.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL218,5,100,1,0.5,300,40,85,7.5,0.4,300,40,h2_pct p_bar phi,False
+FL138,6,60,2.5,0.5,350,40,100,7.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,6,70,2.49,0.5,350,40,100,7.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,6,80,5,0.5,350,40,100,7.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,6,60,7.5,0.5,350,40,100,7.5,0.33,300,40,h2_pct phi preheat_c,False
+FL174,6,90,2.5,0.5,250,40,100,7.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,6,100,1,0.5,300,40,100,7.5,0.33,300,40,p_bar phi,False
+FL138,7,60,2.5,0.5,350,40,100,10,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,7,70,2.49,0.5,350,40,100,10,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,7,80,5,0.5,350,40,100,10,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,7,60,7.5,0.5,350,40,100,10,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,7,90,2.5,0.5,250,40,100,10,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,7,100,1,0.5,300,40,100,10,0.33,300,40,p_bar phi,False
+FL138,8,60,2.5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,8,70,2.49,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,8,80,5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,8,60,7.5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,8,90,2.5,0.5,250,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,8,100,1,0.5,300,40,100,12.5,0.33,300,40,p_bar phi,False
+FL138,9,60,2.5,0.5,350,40,100,5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,9,70,2.49,0.5,350,40,100,5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,9,80,5,0.5,350,40,100,5,0.33,300,40,h2_pct phi preheat_c,False
+FL146,9,60,7.5,0.5,350,40,100,5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,9,90,2.5,0.5,250,40,100,5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,9,100,1,0.5,300,40,100,5,0.33,300,40,p_bar phi,False
+FL138,10,60,2.5,0.5,350,40,100,15,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,10,70,2.49,0.5,350,40,100,15,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,10,80,5,0.5,350,40,100,15,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,10,60,7.5,0.5,350,40,100,15,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,10,90,2.5,0.5,250,40,100,15,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,10,100,1,0.5,300,40,100,15,0.33,300,40,p_bar phi,False
+FL138,11,60,2.5,0.5,350,40,100,2.5,0.33,105,40,h2_pct phi preheat_c,False
+FL139,11,70,2.49,0.5,350,40,100,2.5,0.33,105,40,h2_pct p_bar phi preheat_c,False
+FL144,11,80,5,0.5,350,40,100,2.5,0.33,105,40,h2_pct p_bar phi preheat_c,False
+FL146,11,60,7.5,0.5,350,40,100,2.5,0.33,105,40,h2_pct p_bar phi preheat_c,False
+FL174,11,90,2.5,0.5,250,40,100,2.5,0.33,105,40,h2_pct phi preheat_c,False
+FL218,11,100,1,0.5,300,40,100,2.5,0.33,105,40,p_bar phi preheat_c,False
+FL138,12,60,2.5,0.5,350,40,100,5,0.3,300,40,h2_pct p_bar phi preheat_c,False
+FL139,12,70,2.49,0.5,350,40,100,5,0.3,300,40,h2_pct p_bar phi preheat_c,False
+FL144,12,80,5,0.5,350,40,100,5,0.3,300,40,h2_pct phi preheat_c,False
+FL146,12,60,7.5,0.5,350,40,100,5,0.3,300,40,h2_pct p_bar phi preheat_c,False
+FL174,12,90,2.5,0.5,250,40,100,5,0.3,300,40,h2_pct p_bar phi preheat_c,False
+FL218,12,100,1,0.5,300,40,100,5,0.3,300,40,p_bar phi,False
+FL138,13,60,2.5,0.5,350,40,100,5,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL139,13,70,2.49,0.5,350,40,100,5,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL144,13,80,5,0.5,350,40,100,5,0.35,300,40,h2_pct phi preheat_c,False
+FL146,13,60,7.5,0.5,350,40,100,5,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL174,13,90,2.5,0.5,250,40,100,5,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL218,13,100,1,0.5,300,40,100,5,0.35,300,40,p_bar phi,False
+FL138,14,60,2.5,0.5,350,40,100,5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL139,14,70,2.49,0.5,350,40,100,5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL144,14,80,5,0.5,350,40,100,5,0.37,300,40,h2_pct phi preheat_c,False
+FL146,14,60,7.5,0.5,350,40,100,5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL174,14,90,2.5,0.5,250,40,100,5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL218,14,100,1,0.5,300,40,100,5,0.37,300,40,p_bar phi,False
+FL138,15,60,2.5,0.5,350,40,90,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL139,15,70,2.49,0.5,350,40,90,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,15,80,5,0.5,350,40,90,5,0.4,300,40,h2_pct phi preheat_c,False
+FL146,15,60,7.5,0.5,350,40,90,5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,15,90,2.5,0.5,250,40,90,5,0.4,300,40,p_bar phi preheat_c,False
+FL218,15,100,1,0.5,300,40,90,5,0.4,300,40,h2_pct p_bar phi,False
+FL138,16,60,2.5,0.5,350,40,80,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL139,16,70,2.49,0.5,350,40,80,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,16,80,5,0.5,350,40,80,5,0.45,300,40,phi preheat_c,False
+FL146,16,60,7.5,0.5,350,40,80,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,16,90,2.5,0.5,250,40,80,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL218,16,100,1,0.5,300,40,80,5,0.45,300,40,h2_pct p_bar phi,False
+FL138,17,60,2.5,0.5,350,40,70,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL139,17,70,2.49,0.5,350,40,70,5,0.45,300,40,p_bar phi preheat_c,False
+FL144,17,80,5,0.5,350,40,70,5,0.45,300,40,h2_pct phi preheat_c,False
+FL146,17,60,7.5,0.5,350,40,70,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,17,90,2.5,0.5,250,40,70,5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL218,17,100,1,0.5,300,40,70,5,0.45,300,40,h2_pct p_bar phi,False
+FL138,18,60,2.5,0.5,350,40,100,2.5,0.4,300,40,h2_pct phi preheat_c,False
+FL139,18,70,2.49,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,18,80,5,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL146,18,60,7.5,0.5,350,40,100,2.5,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,18,90,2.5,0.5,250,40,100,2.5,0.4,300,40,h2_pct phi preheat_c,False
+FL218,18,100,1,0.5,300,40,100,2.5,0.4,300,40,p_bar phi,False
+FL138,19,60,2.5,0.5,350,40,100,3.75,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL139,19,70,2.49,0.5,350,40,100,3.75,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL144,19,80,5,0.5,350,40,100,3.75,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL146,19,60,7.5,0.5,350,40,100,3.75,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL174,19,90,2.5,0.5,250,40,100,3.75,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL218,19,100,1,0.5,300,40,100,3.75,0.37,300,40,p_bar phi,False
+FL138,20,60,2.5,0.5,350,40,90,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL139,20,70,2.49,0.5,350,40,90,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,20,80,5,0.5,350,40,90,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL146,20,60,7.5,0.5,350,40,90,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,20,90,2.5,0.5,250,40,90,3.75,0.45,300,40,p_bar phi preheat_c,False
+FL218,20,100,1,0.5,300,40,90,3.75,0.45,300,40,h2_pct p_bar phi,False
+FL138,21,60,2.5,0.5,350,40,90,3.75,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL139,21,70,2.49,0.5,350,40,90,3.75,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,21,80,5,0.5,350,40,90,3.75,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL146,21,60,7.5,0.5,350,40,90,3.75,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,21,90,2.5,0.5,250,40,90,3.75,0.4,300,40,p_bar phi preheat_c,False
+FL218,21,100,1,0.5,300,40,90,3.75,0.4,300,40,h2_pct p_bar phi,False
+FL138,22,60,2.5,0.5,350,40,80,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL139,22,70,2.49,0.5,350,40,80,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,22,80,5,0.5,350,40,80,3.75,0.45,300,40,p_bar phi preheat_c,False
+FL146,22,60,7.5,0.5,350,40,80,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,22,90,2.5,0.5,250,40,80,3.75,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL218,22,100,1,0.5,300,40,80,3.75,0.45,300,40,h2_pct p_bar phi,False
+FL138,23,60,2.5,0.5,350,40,80,2.5,0.5,300,40,h2_pct preheat_c,False
+FL139,23,70,2.49,0.5,350,40,80,2.5,0.5,300,40,h2_pct p_bar preheat_c,False
+FL144,23,80,5,0.5,350,40,80,2.5,0.5,300,40,p_bar preheat_c,False
+FL146,23,60,7.5,0.5,350,40,80,2.5,0.5,300,40,h2_pct p_bar preheat_c,False
+FL174,23,90,2.5,0.5,250,40,80,2.5,0.5,300,40,h2_pct preheat_c,False
+FL218,23,100,1,0.5,300,40,80,2.5,0.5,300,40,h2_pct p_bar,False
+FL138,24,60,2.5,0.5,350,40,80,2.5,0.45,300,40,h2_pct phi preheat_c,False
+FL139,24,70,2.49,0.5,350,40,80,2.5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,24,80,5,0.5,350,40,80,2.5,0.45,300,40,p_bar phi preheat_c,False
+FL146,24,60,7.5,0.5,350,40,80,2.5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,24,90,2.5,0.5,250,40,80,2.5,0.45,300,40,h2_pct phi preheat_c,False
+FL218,24,100,1,0.5,300,40,80,2.5,0.45,300,40,h2_pct p_bar phi,False
+FL138,25,60,2.5,0.5,350,40,90,2.5,0.5,300,40,h2_pct preheat_c,False
+FL139,25,70,2.49,0.5,350,40,90,2.5,0.5,300,40,h2_pct p_bar preheat_c,False
+FL144,25,80,5,0.5,350,40,90,2.5,0.5,300,40,h2_pct p_bar preheat_c,False
+FL146,25,60,7.5,0.5,350,40,90,2.5,0.5,300,40,h2_pct p_bar preheat_c,False
+FL174,25,90,2.5,0.5,250,40,90,2.5,0.5,300,40,preheat_c,False
+FL218,25,100,1,0.5,300,40,90,2.5,0.5,300,40,h2_pct p_bar,False
+FL138,26,60,2.5,0.5,350,40,90,2.5,0.45,300,40,h2_pct phi preheat_c,False
+FL139,26,70,2.49,0.5,350,40,90,2.5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,26,80,5,0.5,350,40,90,2.5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL146,26,60,7.5,0.5,350,40,90,2.5,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,26,90,2.5,0.5,250,40,90,2.5,0.45,300,40,phi preheat_c,False
+FL218,26,100,1,0.5,300,40,90,2.5,0.45,300,40,h2_pct p_bar phi,False
+FL138,27,60,2.5,0.5,350,40,80,7,0.5,300,40,h2_pct p_bar preheat_c,False
+FL139,27,70,2.49,0.5,350,40,80,7,0.5,300,40,h2_pct p_bar preheat_c,False
+FL144,27,80,5,0.5,350,40,80,7,0.5,300,40,p_bar preheat_c,False
+FL146,27,60,7.5,0.5,350,40,80,7,0.5,300,40,h2_pct p_bar preheat_c,False
+FL174,27,90,2.5,0.5,250,40,80,7,0.5,300,40,h2_pct p_bar preheat_c,False
+FL218,27,100,1,0.5,300,40,80,7,0.5,300,40,h2_pct p_bar,False
+FL138,28,60,2.5,0.5,350,40,80,7,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL139,28,70,2.49,0.5,350,40,80,7,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL144,28,80,5,0.5,350,40,80,7,0.45,300,40,p_bar phi preheat_c,False
+FL146,28,60,7.5,0.5,350,40,80,7,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL174,28,90,2.5,0.5,250,40,80,7,0.45,300,40,h2_pct p_bar phi preheat_c,False
+FL218,28,100,1,0.5,300,40,80,7,0.45,300,40,h2_pct p_bar phi,False
+FL138,29,60,2.5,0.5,350,40,90,7,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL139,29,70,2.49,0.5,350,40,90,7,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL144,29,80,5,0.5,350,40,90,7,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL146,29,60,7.5,0.5,350,40,90,7,0.4,300,40,h2_pct p_bar phi preheat_c,False
+FL174,29,90,2.5,0.5,250,40,90,7,0.4,300,40,p_bar phi preheat_c,False
+FL218,29,100,1,0.5,300,40,90,7,0.4,300,40,h2_pct p_bar phi,False
+FL138,30,60,2.5,0.5,350,40,100,7,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,30,70,2.49,0.5,350,40,100,7,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,30,80,5,0.5,350,40,100,7,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,30,60,7.5,0.5,350,40,100,7,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,30,90,2.5,0.5,250,40,100,7,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,30,100,1,0.5,300,40,100,7,0.33,300,40,p_bar phi,False
+FL138,31,60,2.5,0.5,350,40,100,7,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL139,31,70,2.49,0.5,350,40,100,7,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL144,31,80,5,0.5,350,40,100,7,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL146,31,60,7.5,0.5,350,40,100,7,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL174,31,90,2.5,0.5,250,40,100,7,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL218,31,100,1,0.5,300,40,100,7,0.35,300,40,p_bar phi,False
+FL138,32,60,2.5,0.5,350,40,100,8.5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL139,32,70,2.49,0.5,350,40,100,8.5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL144,32,80,5,0.5,350,40,100,8.5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL146,32,60,7.5,0.5,350,40,100,8.5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL174,32,90,2.5,0.5,250,40,100,8.5,0.37,300,40,h2_pct p_bar phi preheat_c,False
+FL218,32,100,1,0.5,300,40,100,8.5,0.37,300,40,p_bar phi,False
+FL138,33,60,2.5,0.5,350,40,80,8.5,0.55,300,40,h2_pct p_bar phi preheat_c,False
+FL139,33,70,2.49,0.5,350,40,80,8.5,0.55,300,40,h2_pct p_bar phi preheat_c,False
+FL144,33,80,5,0.5,350,40,80,8.5,0.55,300,40,p_bar phi preheat_c,False
+FL146,33,60,7.5,0.5,350,40,80,8.5,0.55,300,40,h2_pct p_bar phi preheat_c,False
+FL174,33,90,2.5,0.5,250,40,80,8.5,0.55,300,40,h2_pct p_bar phi preheat_c,False
+FL218,33,100,1,0.5,300,40,80,8.5,0.55,300,40,h2_pct p_bar phi,False
+FL138,34,60,2.5,0.5,350,40,100,10,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL139,34,70,2.49,0.5,350,40,100,10,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL144,34,80,5,0.5,350,40,100,10,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL146,34,60,7.5,0.5,350,40,100,10,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL174,34,90,2.5,0.5,250,40,100,10,0.35,300,40,h2_pct p_bar phi preheat_c,False
+FL218,34,100,1,0.5,300,40,100,10,0.35,300,40,p_bar phi,False
+FL138,35,60,2.5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL139,35,70,2.49,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL144,35,80,5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL146,35,60,7.5,0.5,350,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL174,35,90,2.5,0.5,250,40,100,12.5,0.33,300,40,h2_pct p_bar phi preheat_c,False
+FL218,35,100,1,0.5,300,40,100,12.5,0.33,300,40,p_bar phi,False

@@ -1,0 +1,314 @@
+{
+  "experiments": 34,
+  "raw_frame_count": 24400,
+  "png_count": 48800,
+  "all_png_crc_mode_size_ok": true,
+  "per_condition": [
+    {
+      "experiment": 1,
+      "frames": 800,
+      "variants": {
+        "background_only": 800,
+        "empirical_row_gain": 800
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 2,
+      "frames": 800,
+      "variants": {
+        "background_only": 800,
+        "empirical_row_gain": 800
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 3,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 4,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 5,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 6,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 7,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 8,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 9,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 10,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 11,
+      "frames": 1000,
+      "variants": {
+        "background_only": 1000,
+        "empirical_row_gain": 1000
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 12,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 13,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 14,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 15,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 16,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 18,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 19,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 20,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 21,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 22,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 23,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 24,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 25,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 26,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 27,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 28,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 29,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 30,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 31,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 32,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 33,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 34,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    },
+    {
+      "experiment": 35,
+      "frames": 600,
+      "variants": {
+        "background_only": 600,
+        "empirical_row_gain": 600
+      },
+      "constant": {}
+    }
+  ]
+}
