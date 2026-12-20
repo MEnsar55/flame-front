@@ -1,0 +1,25 @@
+# Flame Front Extraction — Phase 1
+
+[Turkish / Türkçe](README.tr.md)
+
+This phase reproduces the published baseline, prepares experimental OH-PLIF images and checks the simulation dataset before subsequent flame-front analysis.
+
+| Step | Result |
+|---|---|
+| 1. Baseline | Published Attention U-Net VGG16 evaluated on 10 official test images; mean IoU 0.73485 (published: 0.735). |
+| 2. Experimental data | 24,400 raw images from 34 PSI conditions processed; 48,800 grayscale 512 × 256 PNGs verified. |
+| 3. Simulation | Full BLASTNet φ = 0.5 archive downloaded and all 80 files verified; all 15 physical fields at five center-plane snapshots retained as a compact working dataset. |
+
+## Results and reproduction
+- Reports: [English](Phase1_Report_EN.pdf) and [Türkçe](Faz1_Teslim_Raporu.pdf).
+- `baseline/`: evaluation, masks, metrics and the official split manifest.
+- `psi/`: preprocessing code, background means, image manifest and quality checks.
+- `overlap/`: operating-condition comparison and targeted image overlap screen.
+- `dns_full/`: validation of the complete archive and center-plane extraction code.
+- [Technical guide](TECHNICAL_GUIDE_EN.md) | [Source links](SOURCES.md)
+
+The background-subtracted PSI images are the primary experimental output. The alternative row-gain correction is exploratory. The published material does not provide the exact laser-sheet profile or crop coordinates, so this is not a pixel-identical reproduction of the 2024 preprocessing. The targeted overlap screen found no verified duplicate, but does not establish complete independence.
+
+The processed image archives and BLASTNet center-plane NPZ are separate deliverables, not stored in Git history. The original datasets are available through SOURCES.md and can be regenerated using the technical guide.
+
+[Data sources, attribution and licenses](DATA_LICENSES.md).
