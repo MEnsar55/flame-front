@@ -21,6 +21,6 @@ python psi_geometry_v2.py process EXP_1_35_Plif.zip psi_background_means.npz Exp
 python psi_geometry_v2.py validate release_processed_v2
 ```
 
-The full regeneration validates 34 conditions, 24,400 paired frames, 48,800 PNGs, nonconstant grayscale images, CRC, square pixels, crop geometry and archive sizes. The local full dataset must not be declared verified until this command completes successfully. The public inventory must then be reconciled against the actual uploaded assets.
+The full regeneration passed validation: 34 conditions, 24,400 paired frames, 48,800 PNGs, nonconstant grayscale images, CRC, nominal square pixels, crop geometry and archive sizes. The [published v2 release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) contains 34 PSI ZIPs totaling 3.30 GB; actual published sizes and digests match the repository [inventory](processed/file_inventory.csv).
 
 Six synthetic tests passed, including end-to-end signed B16 processing. A targeted range sample of 32 real EXP01 raw frames produced 64 validated PNGs. See `v2_samples/sample_checks.json` and `v2_samples/sample_comparison.png`; the sample is not a full archive validation.

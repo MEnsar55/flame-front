@@ -29,7 +29,7 @@ python psi_geometry_v2.py process EXP_1_35_Plif.zip psi_background_means.npz Exp
 python psi_geometry_v2.py validate release_processed_v2
 ```
 
-The previous public release's actual sizes are recorded in psi/v1_release/v1_release_inventory.csv. V2 regeneration is verified separately; its final inventory must match the newly published assets before use.
+The previous public release's actual sizes are recorded in psi/v1_release/v1_release_inventory.csv. V2 regeneration passed full validation and the [published release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) contains 34 PSI ZIPs totaling 3.30 GB. The repository inventory at psi/processed/file_inventory.csv matches all actual published sizes and SHA-256 digests and contains the final download URLs.
 
 ## 3. Overlap screen
 The six baseline operating conditions were compared with all 35 PSI conditions, using H₂ percentage, pressure, equivalence ratio, preheat and flow velocity; none matched on every parameter. Recording comments corroborated differences in the three closest pairs. A targeted scale-constrained visual screen compared 30 Springer references with 61 PSI frames; no duplicate was confirmed. This sample is not an exhaustive proof that the datasets are independent. The screen scripts and scores are in overlap/.

@@ -1,6 +1,6 @@
 # Alev Cephesi Çıkarımı — Faz 1
 
-**PSI geometri düzeltmesi sürüyor:** Birinci sürüm görüntüleri yalnızca izlenebilirlik içindir; eğrilik hesabında kullanılmamalıdır. [Yeni yöntem ve testler](psi/GEOMETRY_V2.md).
+**[Düzeltilmiş PSI v2 Release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2):** 34 arşiv (3,30 GB), 48.800 doğrulanmış PNG. Birinci sürüm görüntüleri yalnızca izlenebilirlik içindir; eğrilik hesabında kullanılmamalıdır. [Yeni yöntem ve testler](psi/GEOMETRY_V2.md).
 
 [English](README.md)
 
@@ -9,7 +9,7 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 | Adım | Sonuç |
 |---|---|
 | 1. Temel model | Attention U-Net VGG16, 10 resmî test karesi; ortalama IoU 0,73485 (makale: 0,735). |
-| 2. Deney verisi | 34 PSI deneyinden 24.400 ham kare işlendi; 48.800 gri tonlu 512 × 256 PNG doğrulandı. |
+| 2. Deney verisi | 34 PSI deneyinden 24.400 ham kare yeniden işlendi; nominal kare piksel geometrisine sahip 48.800 gri tonlu 512 × 256 PNG doğrulandı. |
 | 3. Simülasyon | BLASTNet φ = 0,5 tam arşivi indirildi ve 80 dosyanın tamamı doğrulandı. Beş ana ait 15 fiziksel alanın orta düzlem kesitleri hazırlandı. |
 
 ## Dosyalar
@@ -22,6 +22,6 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 
 Birinci sürümde arka plan çıkarımı ana çıktıydı. Yeni sürüm, aynı geometriye sahip ampirik düzeltmeli ana set ve yalnızca arka planı çıkarılmış kontrol seti kullanır. Özgün lazer profili ve kırpma koordinatları yayımlanmadığından 2024 ön işlemesi birebir tekrarlanmış değildir. Hedefli taramada doğrulanmış ortak kare bulunmamış olsa da tam bağımsızlık kanıtlanmamıştır.
 
-İşlenmiş görüntü arşivleri ve BLASTNet orta düzlem verileri ayrı teslim dosyalarıdır; Git geçmişine eklenmez. Özgün veri setleri SOURCES.md bağlantılarında bulunur. İşlenmiş çıktılar teknik kılavuzla yeniden üretilebilir.
+İşlenmiş görüntü arşivleri ve BLASTNet orta düzlem verileri [v2 Release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) üzerinden sunulur; Git geçmişine eklenmez. [Depodaki dosya envanteri](psi/processed/file_inventory.csv) güncel indirme bağlantılarını içerir; Release içindeki taslak aşamasında oluşturulan kopyanın bağlantıları eski kalmış olabilir. Özgün veri setleri SOURCES.md bağlantılarında bulunur. İşlenmiş çıktılar teknik kılavuzla yeniden üretilebilir.
 
 [Veri kaynakları, atıflar ve lisanslar](DATA_LICENSES.md).

@@ -1,28 +1,13 @@
 [
   {
     "run": 1,
-    "h2_eligible": true,
     "archive": "EXP_01.zip",
-    "bytes": 121743784,
+    "bytes": 108059252,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 800,
-    "processed_frames": 800,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -21.075876235961914,
-        1315.927490234375,
-        0
-      ],
-      "empirical_row_gain": [
-        -11.072310447692871,
-        369.7049560546875,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -35,14 +20,35 @@
       "equivalence_ratio": 0.4,
       "nominal_raw_mm_per_pixel": 0.2424,
       "nominal_output_mm_per_pixel_xy": [
-        0.280275,
+        0.25755,
         0.25755
       ]
     },
-    "source_member_count": 800,
-    "first_frame": 1,
-    "last_frame": 800,
-    "profile": [
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -398,20 +404,127 @@
       774,
       800
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.02919176587950099,
+      "omitted_positive_signal_fraction_median": 0.039069800055169975,
+      "omitted_positive_signal_fraction_max": 0.0542462185629888,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03807369041080034,
+        0.04019528288312109,
+        0.03148632989584756,
+        0.03395754818094917,
+        0.04832079365174001,
+        0.041607710186113415,
+        0.038111628047648546,
+        0.03894568633395411,
+        0.03680660431300572,
+        0.0411733646124014,
+        0.04046280182899216,
+        0.045109603751358286,
+        0.0357194388154893,
+        0.035310625495591226,
+        0.03317645404704823,
+        0.035114376917699405,
+        0.04185797513643318,
+        0.03964237378608252,
+        0.037400466265999965,
+        0.03458184791848592,
+        0.03980426479496406,
+        0.04031398673539182,
+        0.05146762399915473,
+        0.03536325520578431,
+        0.0542462185629888,
+        0.045220517174043275,
+        0.03384010871584555,
+        0.03919391377638584,
+        0.04064717315597547,
+        0.02919176587950099,
+        0.045181775061919796,
+        0.03467249204090541
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      24,
+      0,
+      568,
+      272
+    ],
+    "source_frames": 800,
+    "processed_frames": 800,
     "variant_counts": {
-      "background_only": 800,
-      "empirical_row_gain": 800
+      "empirical_row_gain": 800,
+      "background_only": 800
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -12.373170852661133,
+        368.9430847167969,
+        0
+      ],
+      "background_only": [
+        -21.024944305419922,
+        1310.385498046875,
+        0
+      ]
     }
   },
   {
     "run": 2,
-    "h2_eligible": true,
     "archive": "EXP_02.zip",
-    "bytes": 92880335,
+    "bytes": 94043999,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 100.0,
+      "pressure_bar": 2.5,
+      "preheat_C": 300.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.4,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       1.0,
       1.0,
@@ -766,56 +879,127 @@
       774,
       800
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.02366404379483044,
+      "omitted_positive_signal_fraction_median": 0.03227413266285338,
+      "omitted_positive_signal_fraction_max": 0.04659068664587411,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.030339359134574168,
+        0.031055468670651922,
+        0.02896959246152494,
+        0.0340084843183369,
+        0.03588540900403459,
+        0.03284049494143856,
+        0.028295119538589594,
+        0.026949856205090314,
+        0.0330767980774682,
+        0.029884668800682974,
+        0.036722829041659986,
+        0.028317215881678598,
+        0.028053888337671674,
+        0.033896327367424935,
+        0.02597030978692729,
+        0.036202172539900254,
+        0.04659068664587411,
+        0.032237179012393175,
+        0.036212634121576284,
+        0.03231108631331359,
+        0.03243404780293243,
+        0.02366404379483044,
+        0.03096790394297912,
+        0.033517158279937474,
+        0.033693288862697984,
+        0.034118206236265484,
+        0.03508158302562878,
+        0.030891720819858758,
+        0.031123807791013404,
+        0.03981034789711637,
+        0.03177580318292983,
+        0.02845741886973118
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 100.0,
-      "pressure_bar": 2.5,
-      "preheat_C": 300.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.4,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 800,
     "processed_frames": 800,
     "variant_counts": {
-      "background_only": 800,
-      "empirical_row_gain": 800
+      "empirical_row_gain": 800,
+      "background_only": 800
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -5.34196662902832,
-        2750.9443359375,
+      "empirical_row_gain": [
+        -4.856956958770752,
+        553.0230712890625,
         0
       ],
-      "empirical_row_gain": [
-        -6.845944404602051,
-        552.7645874023438,
+      "background_only": [
+        -4.717345714569092,
+        2752.230712890625,
         0
       ]
     }
   },
   {
     "run": 3,
-    "h2_eligible": true,
     "archive": "EXP_03.zip",
-    "bytes": 138716006,
+    "bytes": 141943810,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 85.0,
+      "pressure_bar": 5.0,
+      "preheat_C": 300.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.475,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       1.0,
       1.0,
@@ -1181,56 +1365,127 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.04308620112324183,
+      "omitted_positive_signal_fraction_median": 0.052923171598358215,
+      "omitted_positive_signal_fraction_max": 0.07959377867394767,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.04708958548186595,
+        0.04308620112324183,
+        0.05552575235147022,
+        0.05001940125285456,
+        0.04537862647814883,
+        0.049982967375024646,
+        0.05629785045968342,
+        0.05565048458008754,
+        0.04503451227047628,
+        0.04732803905826725,
+        0.07959377867394767,
+        0.0434971890142016,
+        0.045478770062602196,
+        0.055109471029925555,
+        0.04773907002416265,
+        0.06764311486782412,
+        0.044758524901225935,
+        0.07152824069118269,
+        0.07268661990411919,
+        0.05844449069814077,
+        0.04373322900667078,
+        0.05879174507431398,
+        0.05299913791678688,
+        0.04337889629261103,
+        0.051978674983571116,
+        0.0482375952716543,
+        0.05814409759264884,
+        0.06417401303002813,
+        0.052847205279929546,
+        0.05425827219773076,
+        0.05404448778417327,
+        0.056126688990585726
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 85.0,
-      "pressure_bar": 5.0,
-      "preheat_C": 300.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.475,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 1000,
     "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -43.665992736816406,
-        936.4605712890625,
+      "empirical_row_gain": [
+        -13.160481452941895,
+        412.8579406738281,
         0
       ],
-      "empirical_row_gain": [
-        -22.62056541442871,
-        414.7696838378906,
+      "background_only": [
+        -25.306835174560547,
+        952.791259765625,
         0
       ]
     }
   },
   {
     "run": 4,
-    "h2_eligible": true,
     "archive": "EXP_04.zip",
-    "bytes": 110257762,
+    "bytes": 111669927,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 100.0,
+      "pressure_bar": 1.0,
+      "preheat_C": 281.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.4,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       1.0,
       1.0,
@@ -1600,56 +1855,127 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.023058279530629475,
+      "omitted_positive_signal_fraction_median": 0.03315766864834155,
+      "omitted_positive_signal_fraction_max": 0.03976949816847005,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03976949816847005,
+        0.034710736605545224,
+        0.032700920156778696,
+        0.02950408332644702,
+        0.03911746922305821,
+        0.02888017316755351,
+        0.027422430506126857,
+        0.0351566217761099,
+        0.029396044375301786,
+        0.03661509795974272,
+        0.035474501673629026,
+        0.027150678998874803,
+        0.03914182683978715,
+        0.032941195921977355,
+        0.023058279530629475,
+        0.03652768475612422,
+        0.03247101816776045,
+        0.031216756216756028,
+        0.03519549925126521,
+        0.027639679536050173,
+        0.031220561099909196,
+        0.033527618941601514,
+        0.03353193335870878,
+        0.03752420671849422,
+        0.02944766737804428,
+        0.03366670718078358,
+        0.036368904592088795,
+        0.026883133096307892,
+        0.0282647245340391,
+        0.03545137826371481,
+        0.026876635429518476,
+        0.03337414137470574
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 100.0,
-      "pressure_bar": 1.0,
-      "preheat_C": 281.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.4,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 1000,
     "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        0.9254828691482544,
-        4045.886474609375,
+      "empirical_row_gain": [
+        0.3079327344894409,
+        1771.7071533203125,
         0
       ],
-      "empirical_row_gain": [
-        0.9374561905860901,
-        1786.8564453125,
+      "background_only": [
+        0.30399981141090393,
+        4062.876220703125,
         0
       ]
     }
   },
   {
     "run": 5,
-    "h2_eligible": true,
     "archive": "EXP_05.zip",
-    "bytes": 122836955,
+    "bytes": 136732368,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 85.0,
+      "pressure_bar": 7.5,
+      "preheat_C": 300.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.4,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       1.0,
       1.0,
@@ -2007,56 +2333,127 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.03519389279781108,
+      "omitted_positive_signal_fraction_median": 0.05287087244419574,
+      "omitted_positive_signal_fraction_max": 0.0849252011581169,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.07991386422013247,
+        0.05175060157076818,
+        0.0498513522004389,
+        0.06065795861036515,
+        0.041542363061087,
+        0.05060342333006978,
+        0.0582341477503678,
+        0.06333852402531301,
+        0.04171264708297324,
+        0.04973084520373527,
+        0.06616736872737251,
+        0.03519389279781108,
+        0.05603776449859257,
+        0.052119996545952924,
+        0.06133462904942699,
+        0.05112608318717045,
+        0.040404823877241515,
+        0.0849252011581169,
+        0.04399022897079431,
+        0.04899504268966613,
+        0.05147506689214479,
+        0.047664378913981474,
+        0.07565536799015264,
+        0.05362174834243856,
+        0.06496024119026425,
+        0.06819508096085386,
+        0.05052231360297586,
+        0.059143281333869924,
+        0.04663124365224676,
+        0.07322512678558375,
+        0.07528256854528427,
+        0.07512843216742744
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 85.0,
-      "pressure_bar": 7.5,
-      "preheat_C": 300.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.4,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 1000,
     "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -150.21328735351562,
-        4127.59619140625,
+      "empirical_row_gain": [
+        -12.145236015319824,
+        612.930419921875,
         0
       ],
-      "empirical_row_gain": [
-        -81.3515853881836,
-        3014.08935546875,
+      "background_only": [
+        -15.7093505859375,
+        1290.6300048828125,
         0
       ]
     }
   },
   {
     "run": 6,
-    "h2_eligible": true,
     "archive": "EXP_06.zip",
-    "bytes": 115472982,
+    "bytes": 131651459,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 100.0,
+      "pressure_bar": 7.5,
+      "preheat_C": 300.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.33,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       0.929394543170929,
       0.9262501001358032,
@@ -2366,56 +2763,127 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.018331169401738415,
+      "omitted_positive_signal_fraction_median": 0.026622718452483,
+      "omitted_positive_signal_fraction_max": 0.04469771943307654,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.021282849077532518,
+        0.03564179185633484,
+        0.03386069577375917,
+        0.02575959590401375,
+        0.02506710853881262,
+        0.030218348343514247,
+        0.0271170920798162,
+        0.03111087453620427,
+        0.02624482496405564,
+        0.018331169401738415,
+        0.02272861686050242,
+        0.02490078822091001,
+        0.025040211353287333,
+        0.02700061194091036,
+        0.028875159428426583,
+        0.024750288742233756,
+        0.03360867960338988,
+        0.03209489320196791,
+        0.02531979625361615,
+        0.03000591337197522,
+        0.02855714983152062,
+        0.02366931130270587,
+        0.04469771943307654,
+        0.022845825427562,
+        0.028167812035219078,
+        0.028748352620448513,
+        0.023162575569963,
+        0.03617537910751536,
+        0.023559015419653044,
+        0.02822003418984809,
+        0.020805045661718695,
+        0.020358839102571396
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 100.0,
-      "pressure_bar": 7.5,
-      "preheat_C": 300.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.33,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 1000,
     "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -223.4024200439453,
-        4169.98095703125,
+      "empirical_row_gain": [
+        -13.358181953430176,
+        513.7312622070312,
         0
       ],
-      "empirical_row_gain": [
-        -106.8960189819336,
-        2280.3056640625,
+      "background_only": [
+        -46.46163558959961,
+        1155.3721923828125,
         0
       ]
     }
   },
   {
     "run": 7,
-    "h2_eligible": true,
     "archive": "EXP_07.zip",
-    "bytes": 119585255,
+    "bytes": 138939973,
     "shape_hw": [
       256,
       512
     ],
+    "geometry_version": "psi-square-v2",
+    "conditions": {
+      "raw_shape_hw": [
+        272,
+        592
+      ],
+      "h2_pct_vol": 100.0,
+      "pressure_bar": 10.0,
+      "preheat_C": 300.0,
+      "velocity_m_s": 40.0,
+      "equivalence_ratio": 0.33,
+      "nominal_raw_mm_per_pixel": 0.2424,
+      "nominal_output_mm_per_pixel_xy": [
+        0.25755,
+        0.25755
+      ]
+    },
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
     "gain": [
       0.7731761336326599,
       0.7731761336326599,
@@ -2725,71 +3193,87 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.021647565308080076,
+      "omitted_positive_signal_fraction_median": 0.031779057377148034,
+      "omitted_positive_signal_fraction_max": 0.05319290422200932,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03572770112199595,
+        0.028435079720663153,
+        0.028526230639123122,
+        0.02639930140209886,
+        0.03267483675234155,
+        0.040278334584461124,
+        0.03526836790864157,
+        0.021647565308080076,
+        0.029481993025094032,
+        0.04132125265363487,
+        0.04883980261855686,
+        0.02646039875819027,
+        0.031153556052600576,
+        0.029580824298404838,
+        0.029264094021038814,
+        0.05319290422200932,
+        0.03834158474640656,
+        0.028443598335755153,
+        0.03678000556292335,
+        0.02680633104344533,
+        0.03938568698710413,
+        0.027949190879509447,
+        0.03808470063905875,
+        0.0324045587016955,
+        0.029017355087627855,
+        0.028785080964637187,
+        0.03572904799259249,
+        0.03774645144195143,
+        0.04291758018384842,
+        0.02534520717158612,
+        0.029595671232624295,
+        0.032667263485399126
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
     "roi_xyxy": [
+      24,
       0,
-      0,
-      592,
+      568,
       272
     ],
-    "conditions": {
-      "raw_shape_hw": [
-        272,
-        592
-      ],
-      "h2_pct_vol": 100.0,
-      "pressure_bar": 10.0,
-      "preheat_C": 300.0,
-      "velocity_m_s": 40.0,
-      "equivalence_ratio": 0.33,
-      "nominal_raw_mm_per_pixel": 0.2424,
-      "nominal_output_mm_per_pixel_xy": [
-        0.280275,
-        0.25755
-      ]
-    },
     "source_frames": 1000,
     "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
     },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
     "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -193.53732299804688,
-        4066.498779296875,
+      "empirical_row_gain": [
+        -16.244384765625,
+        349.1674499511719,
         0
       ],
-      "empirical_row_gain": [
-        -94.84622955322266,
-        2931.02880859375,
+      "background_only": [
+        -23.446239471435547,
+        912.7138671875,
         0
       ]
     }
   },
   {
     "run": 8,
-    "h2_eligible": true,
     "archive": "EXP_08.zip",
-    "bytes": 158960685,
+    "bytes": 146359158,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 1000,
-    "processed_frames": 1000,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -47.6838264465332,
-        4153.83251953125,
-        0
-      ],
-      "empirical_row_gain": [
-        -25.391632080078125,
-        3364.433349609375,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -2802,14 +3286,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.2424,
       "nominal_output_mm_per_pixel_xy": [
-        0.280275,
+        0.25755,
         0.25755
       ]
     },
-    "source_member_count": 1000,
-    "first_frame": 1,
-    "last_frame": 1000,
-    "profile": [
+    "geometry": {
+      "native_width": 592,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.2424,
+      "crop_x0": 24,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 568,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.25755,
+      "output_nominal_mm_per_pixel_y": 0.25755,
+      "legacy_pitch_x_over_y": 1.088235294117647,
+      "legacy_pitch_anisotropy_percent": 8.823529411764696,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.7490867972373962,
       0.7458140850067139,
       0.7375812530517578,
@@ -3118,35 +3623,87 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.020249710873562126,
+      "omitted_positive_signal_fraction_median": 0.0349053313761199,
+      "omitted_positive_signal_fraction_max": 0.06189820844612299,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.02534345921278314,
+        0.06189820844612299,
+        0.029434721805668265,
+        0.028156512570720233,
+        0.025688549740744592,
+        0.050650086926086135,
+        0.045558153541212176,
+        0.04211311688287938,
+        0.03821705676569997,
+        0.028718129399587667,
+        0.027057611026899245,
+        0.04152733438993413,
+        0.025795622228089607,
+        0.03085643879387498,
+        0.046805205192796205,
+        0.05709545748328487,
+        0.020249710873562126,
+        0.03925019306118185,
+        0.04330580362017123,
+        0.040124521371461656,
+        0.04607298201405409,
+        0.02850858885293493,
+        0.03504119181724313,
+        0.031694465857107286,
+        0.027735299165901613,
+        0.04451514551030458,
+        0.03933725635896639,
+        0.03101709477941218,
+        0.02628019221357914,
+        0.034769470934996674,
+        0.02349778868477287,
+        0.04460209174054564
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      24,
+      0,
+      568,
+      272
+    ],
+    "source_frames": 1000,
+    "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -17.097238540649414,
+        245.23336791992188,
+        0
+      ],
+      "background_only": [
+        -14.758774757385254,
+        619.0475463867188,
+        0
+      ]
     }
   },
   {
     "run": 9,
-    "h2_eligible": true,
     "archive": "EXP_09.zip",
-    "bytes": 142816976,
+    "bytes": 132343579,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 1000,
-    "processed_frames": 1000,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -15.376025199890137,
-        3309.213134765625,
-        0
-      ],
-      "empirical_row_gain": [
-        -14.717907905578613,
-        4724.35546875,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         256,
@@ -3159,14 +3716,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.2516,
       "nominal_output_mm_per_pixel_xy": [
-        0.29091249999999996,
+        0.2516,
         0.2516
       ]
     },
-    "source_member_count": 1000,
-    "first_frame": 1,
-    "last_frame": 1000,
-    "profile": [
+    "geometry": {
+      "native_width": 592,
+      "native_height": 256,
+      "native_nominal_mm_per_pixel": 0.2516,
+      "crop_x0": 40,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 552,
+      "crop_y1_exclusive": 256,
+      "crop_width": 512,
+      "crop_height": 256,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0,
+      "source_pixels_per_output_y": 1.0,
+      "output_nominal_mm_per_pixel_x": 0.2516,
+      "output_nominal_mm_per_pixel_y": 0.2516,
+      "legacy_pitch_x_over_y": 1.15625,
+      "legacy_pitch_anisotropy_percent": 15.625,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -3482,35 +4060,87 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.037110354211039295,
+      "omitted_positive_signal_fraction_median": 0.05567026325664333,
+      "omitted_positive_signal_fraction_max": 0.07001212846678673,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.05459400295414296,
+        0.05562182979355614,
+        0.05896935584328502,
+        0.06488514843242932,
+        0.049671648952241076,
+        0.045085146111815286,
+        0.061684154104634736,
+        0.05916026021300248,
+        0.0522304103706317,
+        0.04738421496693008,
+        0.04743208235300463,
+        0.052848735708514775,
+        0.05571869671973051,
+        0.05824346849623107,
+        0.055017080465077535,
+        0.05599382896229226,
+        0.056113815172266816,
+        0.037110354211039295,
+        0.05327446038238029,
+        0.049923205593677966,
+        0.06635258360118765,
+        0.052125428573080244,
+        0.0597952432737835,
+        0.06944040810351183,
+        0.07001212846678673,
+        0.0571577457649887,
+        0.05528570675701641,
+        0.05378525527361244,
+        0.06803962198427929,
+        0.06188103846159097,
+        0.06527334310112867,
+        0.050796533454231955
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      40,
+      0,
+      552,
+      256
+    ],
+    "source_frames": 1000,
+    "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -15.925152778625488,
+        448.9920654296875,
+        0
+      ],
+      "background_only": [
+        -15.279998779296875,
+        1845.239990234375,
+        0
+      ]
     }
   },
   {
     "run": 10,
-    "h2_eligible": true,
     "archive": "EXP_10.zip",
-    "bytes": 177296854,
+    "bytes": 167458204,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 1000,
-    "processed_frames": 1000,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -18.068166732788086,
-        497.15875244140625,
-        0
-      ],
-      "empirical_row_gain": [
-        -19.9659481048584,
-        198.37957763671875,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         256,
@@ -3523,14 +4153,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.2516,
       "nominal_output_mm_per_pixel_xy": [
-        0.29091249999999996,
+        0.2516,
         0.2516
       ]
     },
-    "source_member_count": 1000,
-    "first_frame": 1,
-    "last_frame": 1000,
-    "profile": [
+    "geometry": {
+      "native_width": 592,
+      "native_height": 256,
+      "native_nominal_mm_per_pixel": 0.2516,
+      "crop_x0": 40,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 552,
+      "crop_y1_exclusive": 256,
+      "crop_width": 512,
+      "crop_height": 256,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0,
+      "source_pixels_per_output_y": 1.0,
+      "output_nominal_mm_per_pixel_x": 0.2516,
+      "output_nominal_mm_per_pixel_y": 0.2516,
+      "legacy_pitch_x_over_y": 1.15625,
+      "legacy_pitch_anisotropy_percent": 15.625,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.7444775700569153,
       0.7444775700569153,
       0.7444775700569153,
@@ -3823,35 +4474,87 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.049469352720051124,
+      "omitted_positive_signal_fraction_median": 0.06779339940938856,
+      "omitted_positive_signal_fraction_max": 0.1162072004609842,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.05525250610617605,
+        0.06930487110840028,
+        0.06533442336823526,
+        0.05489445001390081,
+        0.0661431967272505,
+        0.08610239467019824,
+        0.09877718801267941,
+        0.07269678524825526,
+        0.05883940177524801,
+        0.07672361155665162,
+        0.06397876302036412,
+        0.05661710926836153,
+        0.06775963537740545,
+        0.058419713669480275,
+        0.1162072004609842,
+        0.07428372447657935,
+        0.08011149886374554,
+        0.06838726420392917,
+        0.06782716344137167,
+        0.05817797442515932,
+        0.07326560595956937,
+        0.049469352720051124,
+        0.057203358420894336,
+        0.07470863553019454,
+        0.051518217811499456,
+        0.08186352995514738,
+        0.0631111097104264,
+        0.10110093423555364,
+        0.05512640517371681,
+        0.07764267844170034,
+        0.07770803254403952,
+        0.06226114793540453
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      40,
+      0,
+      552,
+      256
+    ],
+    "source_frames": 1000,
+    "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -23.32119369506836,
+        150.60385131835938,
+        0
+      ],
+      "background_only": [
+        -18.410003662109375,
+        502.0299987792969,
+        0
+      ]
     }
   },
   {
     "run": 11,
-    "h2_eligible": true,
     "archive": "EXP_11.zip",
-    "bytes": 133551845,
+    "bytes": 122396334,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 1000,
-    "processed_frames": 1000,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -10.205268859863281,
-        4121.49560546875,
-        0
-      ],
-      "empirical_row_gain": [
-        -12.072030067443848,
-        5038.0595703125,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         256,
@@ -3864,14 +4567,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.2516,
       "nominal_output_mm_per_pixel_xy": [
-        0.29091249999999996,
+        0.2516,
         0.2516
       ]
     },
-    "source_member_count": 1000,
-    "first_frame": 1,
-    "last_frame": 1000,
-    "profile": [
+    "geometry": {
+      "native_width": 592,
+      "native_height": 256,
+      "native_nominal_mm_per_pixel": 0.2516,
+      "crop_x0": 40,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 552,
+      "crop_y1_exclusive": 256,
+      "crop_width": 512,
+      "crop_height": 256,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0,
+      "source_pixels_per_output_y": 1.0,
+      "output_nominal_mm_per_pixel_x": 0.2516,
+      "output_nominal_mm_per_pixel_y": 0.2516,
+      "legacy_pitch_x_over_y": 1.15625,
+      "legacy_pitch_anisotropy_percent": 15.625,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -4219,35 +4943,87 @@
       967,
       1000
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.036084040141179476,
+      "omitted_positive_signal_fraction_median": 0.05716980829724675,
+      "omitted_positive_signal_fraction_max": 0.13384012568514708,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.058110369526984014,
+        0.06335714817864063,
+        0.05307671903918124,
+        0.036084040141179476,
+        0.054732952896280926,
+        0.06256459828581923,
+        0.058927534161969344,
+        0.10353322991866161,
+        0.046286551074604394,
+        0.05972214078500821,
+        0.051268640949324616,
+        0.0523766428187415,
+        0.04870905509580489,
+        0.055494618789576365,
+        0.046321317769909345,
+        0.0854314306271973,
+        0.11593463846150506,
+        0.05212585658041089,
+        0.059630787014514755,
+        0.05709009206516043,
+        0.04167995423695492,
+        0.05143453681315283,
+        0.08783313242585906,
+        0.04874588514376861,
+        0.06966962213449583,
+        0.05724952452933307,
+        0.06836040513293216,
+        0.045352603324377266,
+        0.11103078904593582,
+        0.051287041959020174,
+        0.08309424466294027,
+        0.13384012568514708
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      40,
+      0,
+      552,
+      256
+    ],
+    "source_frames": 1000,
+    "processed_frames": 1000,
     "variant_counts": {
-      "background_only": 1000,
-      "empirical_row_gain": 1000
+      "empirical_row_gain": 1000,
+      "background_only": 1000
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -15.589157104492188,
+        1561.9832763671875,
+        0
+      ],
+      "background_only": [
+        -11.699996948242188,
+        2824.5400390625,
+        0
+      ]
     }
   },
   {
     "run": 12,
-    "h2_eligible": true,
     "archive": "EXP_12.zip",
-    "bytes": 86349487,
+    "bytes": 76429568,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -71.71729278564453,
-        4101.55908203125,
-        0
-      ],
-      "empirical_row_gain": [
-        -17.79787826538086,
-        1233.6422119140625,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -4260,14 +5036,35 @@
       "equivalence_ratio": 0.3,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.6804699301719666,
       0.6913144588470459,
       0.6917272806167603,
@@ -4576,35 +5373,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.012655655156993255,
+      "omitted_positive_signal_fraction_median": 0.018032514863432866,
+      "omitted_positive_signal_fraction_max": 0.02498331129255288,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.020119319881915097,
+        0.015022728329543896,
+        0.017485810680088802,
+        0.017092541658554714,
+        0.016344918379299963,
+        0.014041519193043297,
+        0.0183702046903887,
+        0.012655655156993255,
+        0.01692802938002582,
+        0.01983586462983583,
+        0.014311900048386967,
+        0.018062858721326347,
+        0.02433488416025439,
+        0.01700210271786607,
+        0.01859507848996554,
+        0.0213694640545541,
+        0.02498331129255288,
+        0.017750597225782677,
+        0.023569355260183705,
+        0.01874446175618926,
+        0.018022522231264576,
+        0.018637631242445447,
+        0.019308775769356617,
+        0.0162443855131092,
+        0.01720732580358299,
+        0.01619138228981597,
+        0.01722108239806084,
+        0.018708518110665914,
+        0.0216304871819986,
+        0.0160048686471806,
+        0.018042507495601153,
+        0.019864881281818868
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -17.88279914855957,
+        1250.359619140625,
+        0
+      ],
+      "background_only": [
+        -72.74604797363281,
+        4238.47216796875,
+        0
+      ]
     }
   },
   {
     "run": 13,
-    "h2_eligible": true,
     "archive": "EXP_13.zip",
-    "bytes": 87141300,
+    "bytes": 77213607,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -6.859492778778076,
-        1580.86767578125,
-        0
-      ],
-      "empirical_row_gain": [
-        -11.13025951385498,
-        316.1735534667969,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -4617,14 +5466,35 @@
       "equivalence_ratio": 0.35,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.9126489162445068,
       0.9126489162445068,
       0.9126489162445068,
@@ -4933,35 +5803,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.012339325285778474,
+      "omitted_positive_signal_fraction_median": 0.017953217357831876,
+      "omitted_positive_signal_fraction_max": 0.031499548339216706,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.01778451017865495,
+        0.020906994782738594,
+        0.018400055988439686,
+        0.0276192334256183,
+        0.014916323037891518,
+        0.015185590038481595,
+        0.02747107301464377,
+        0.016070903994641415,
+        0.031499548339216706,
+        0.020279405644943394,
+        0.018657549467971435,
+        0.017568979750474258,
+        0.015504552632529646,
+        0.01719540391971581,
+        0.017761645163817584,
+        0.018700290846516258,
+        0.02156842825543475,
+        0.012339325285778474,
+        0.021136316600228112,
+        0.017657146605145366,
+        0.02237269726262293,
+        0.015385752923212325,
+        0.017343546202152133,
+        0.013735512839835493,
+        0.020951511651345067,
+        0.021460578630676005,
+        0.01574757842720118,
+        0.019566724154722822,
+        0.021853598658468434,
+        0.015205535523591596,
+        0.018121924537008807,
+        0.01686462039137764
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -14.05848217010498,
+        317.61737060546875,
+        0
+      ],
+      "background_only": [
+        -7.071776390075684,
+        1588.0869140625,
+        0
+      ]
     }
   },
   {
     "run": 14,
-    "h2_eligible": true,
     "archive": "EXP_14.zip",
-    "bytes": 88975517,
+    "bytes": 78852723,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -16.0457706451416,
-        2591.532958984375,
-        0
-      ],
-      "empirical_row_gain": [
-        -14.568953514099121,
-        700.2116088867188,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -4974,14 +5896,35 @@
       "equivalence_ratio": 0.37,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.930274248123169,
       0.930274248123169,
       0.930274248123169,
@@ -5290,35 +6233,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.01713142327811936,
+      "omitted_positive_signal_fraction_median": 0.023955010077900702,
+      "omitted_positive_signal_fraction_max": 0.04089699303469551,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.02312482909205146,
+        0.02551890724992487,
+        0.01898259303429421,
+        0.023124796651026125,
+        0.033212038789954865,
+        0.018947707432259736,
+        0.021865790967960985,
+        0.02473675326827113,
+        0.03669628095302076,
+        0.027462391912815857,
+        0.028238714311753153,
+        0.03108321255333444,
+        0.01897503527305154,
+        0.04089699303469551,
+        0.020435660395333104,
+        0.02008944422080978,
+        0.02049631358558081,
+        0.019499941434807214,
+        0.01771572713340489,
+        0.030439894669559348,
+        0.01758188028074882,
+        0.028926825322430405,
+        0.03377239811048875,
+        0.02494643368352269,
+        0.031167775911627907,
+        0.025007049340276255,
+        0.02451923835661266,
+        0.018710682376445135,
+        0.01713142327811936,
+        0.02443102028438858,
+        0.018935919684656435,
+        0.023478999871412824
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -11.119115829467773,
+        701.923583984375,
+        0
+      ],
+      "background_only": [
+        -16.452821731567383,
+        2596.890869140625,
+        0
+      ]
     }
   },
   {
     "run": 15,
-    "h2_eligible": true,
     "archive": "EXP_15.zip",
-    "bytes": 92017114,
+    "bytes": 81606251,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -15.305109977722168,
-        1472.614990234375,
-        0
-      ],
-      "empirical_row_gain": [
-        -10.523995399475098,
-        312.85992431640625,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -5331,14 +6326,35 @@
       "equivalence_ratio": 0.4,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -5671,35 +6687,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.02052894635123992,
+      "omitted_positive_signal_fraction_median": 0.027198294112753693,
+      "omitted_positive_signal_fraction_max": 0.034708555624039905,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03092577177271901,
+        0.02941283131782146,
+        0.034708555624039905,
+        0.025668463870788628,
+        0.027329317003158125,
+        0.02600904512385229,
+        0.023121766994094975,
+        0.027597348869017328,
+        0.03409616337468152,
+        0.02817519594840213,
+        0.022025278989002667,
+        0.027086880335261992,
+        0.03345551944366647,
+        0.02873347770490023,
+        0.031299271152880025,
+        0.02646659925446336,
+        0.02319196307485406,
+        0.022446944228621313,
+        0.030279005061394214,
+        0.027471085719086612,
+        0.024427898199232717,
+        0.02730970789024539,
+        0.030919308699605942,
+        0.029523199267632274,
+        0.02416006771542658,
+        0.02697782050718494,
+        0.02311520131524076,
+        0.025202005952151378,
+        0.024229126730929924,
+        0.02568040091742306,
+        0.027856337728233486,
+        0.02052894635123992
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -10.1607084274292,
+        312.5705871582031,
+        0
+      ],
+      "background_only": [
+        -15.867941856384277,
+        1473.3265380859375,
+        0
+      ]
     }
   },
   {
     "run": 16,
-    "h2_eligible": true,
     "archive": "EXP_16.zip",
-    "bytes": 94904658,
+    "bytes": 84067947,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -39.419742584228516,
-        1102.1632080078125,
-        0
-      ],
-      "empirical_row_gain": [
-        -14.39362907409668,
-        381.0267333984375,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -5712,14 +6780,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -6062,35 +7151,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.02521213161509495,
+      "omitted_positive_signal_fraction_median": 0.03445864711500302,
+      "omitted_positive_signal_fraction_max": 0.046108263194038906,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.031192711371360624,
+        0.03090650513240531,
+        0.040663182846243394,
+        0.03349247921357767,
+        0.026023610315314097,
+        0.03216675512207903,
+        0.03293556580555376,
+        0.03832642389907304,
+        0.03832828584572505,
+        0.03372767854404674,
+        0.04138879845678425,
+        0.03845650447472325,
+        0.036266195944872626,
+        0.03119333768879396,
+        0.04002492477909671,
+        0.028642674867650427,
+        0.027573046732139405,
+        0.035189615685959304,
+        0.037065285266698764,
+        0.02762784206171327,
+        0.035963053523233576,
+        0.041552652261182654,
+        0.046108263194038906,
+        0.030553921775429305,
+        0.02745680289676332,
+        0.03185826633155174,
+        0.03993003495247771,
+        0.04002257003342725,
+        0.03673955201468337,
+        0.02521213161509495,
+        0.029303955213672687,
+        0.04282286346537919
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -13.261240005493164,
+        379.5082702636719,
+        0
+      ],
+      "background_only": [
+        -43.29680633544922,
+        1106.855224609375,
+        0
+      ]
     }
   },
   {
     "run": 18,
-    "h2_eligible": true,
     "archive": "EXP_18.zip",
-    "bytes": 80006238,
+    "bytes": 70069952,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -5.317857265472412,
-        2912.60009765625,
-        0
-      ],
-      "empirical_row_gain": [
-        -6.658849716186523,
-        588.2667236328125,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -6103,14 +7244,35 @@
       "equivalence_ratio": 0.4,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -6458,35 +7620,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.01256318627389317,
+      "omitted_positive_signal_fraction_median": 0.018045163379751518,
+      "omitted_positive_signal_fraction_max": 0.02578752822352799,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.020922327592718736,
+        0.01567180955577118,
+        0.016525393977873344,
+        0.01672013410191001,
+        0.013380936485210547,
+        0.0180334224956495,
+        0.016505854866854672,
+        0.013794940009026646,
+        0.018158497379581633,
+        0.01973261991141634,
+        0.02064420078723087,
+        0.016806200319934204,
+        0.020095342785231417,
+        0.01605180709226993,
+        0.01602528779237212,
+        0.01851786898477345,
+        0.01805690426385354,
+        0.022326976921632186,
+        0.013565394646191517,
+        0.02130235963587153,
+        0.01662715001251987,
+        0.02578752822352799,
+        0.01870901551498379,
+        0.02294167376973417,
+        0.013935209644606546,
+        0.021138451312053833,
+        0.018553681662052613,
+        0.018346808057123055,
+        0.014350526297886213,
+        0.020567741362252163,
+        0.01256318627389317,
+        0.017735297057460554
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -4.935245513916016,
+        586.93017578125,
+        0
+      ],
+      "background_only": [
+        -4.887033939361572,
+        2905.982421875,
+        0
+      ]
     }
   },
   {
     "run": 19,
-    "h2_eligible": true,
     "archive": "EXP_19.zip",
-    "bytes": 83591104,
+    "bytes": 73739074,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -6.300103187561035,
-        1987.4561767578125,
-        0
-      ],
-      "empirical_row_gain": [
-        -9.859092712402344,
-        526.6530151367188,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -6499,14 +7713,35 @@
       "equivalence_ratio": 0.37,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -6833,35 +8068,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.014329949240206821,
+      "omitted_positive_signal_fraction_median": 0.019329611665389386,
+      "omitted_positive_signal_fraction_max": 0.03444202871572487,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.02108963027228303,
+        0.018824264517329246,
+        0.01888255863135972,
+        0.016063131701174415,
+        0.019295157315541885,
+        0.019410008291469914,
+        0.03444202871572487,
+        0.01916415008032333,
+        0.01911874772366125,
+        0.02226111068952355,
+        0.019364066015236887,
+        0.023276401914244082,
+        0.019550760898708493,
+        0.01825478477054886,
+        0.015949694684082333,
+        0.021267347894733293,
+        0.014522418291049805,
+        0.02405700578029828,
+        0.0167246411533175,
+        0.016834577995462823,
+        0.01891053661301468,
+        0.026837756067591166,
+        0.016894938397299324,
+        0.014329949240206821,
+        0.018849834619960645,
+        0.020832186398580116,
+        0.024080838831090693,
+        0.020612590614434552,
+        0.021818943886406733,
+        0.016742060167628078,
+        0.022718013074122342,
+        0.022483254053258954
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -8.034913063049316,
+        527.3344116210938,
+        0
+      ],
+      "background_only": [
+        -6.361583709716797,
+        1978.8023681640625,
+        0
+      ]
     }
   },
   {
     "run": 20,
-    "h2_eligible": true,
     "archive": "EXP_20.zip",
-    "bytes": 90480313,
+    "bytes": 80035810,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -10.066556930541992,
-        1698.0140380859375,
-        0
-      ],
-      "empirical_row_gain": [
-        -9.574807167053223,
-        340.0931091308594,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -6874,14 +8161,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -7241,35 +8549,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.020221499960000073,
+      "omitted_positive_signal_fraction_median": 0.0260250008180314,
+      "omitted_positive_signal_fraction_max": 0.03241086470167424,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.024323031060649484,
+        0.022309961861765388,
+        0.027077419911457866,
+        0.024620300309897418,
+        0.031016132627760762,
+        0.022608436804413084,
+        0.021966517000320297,
+        0.020757243728039505,
+        0.02798208944524498,
+        0.028086726583705385,
+        0.026680588921375134,
+        0.030782885230034772,
+        0.031200344054016938,
+        0.03241086470167424,
+        0.024714597097728084,
+        0.020221499960000073,
+        0.021951129374799726,
+        0.025494644271772022,
+        0.03008463171254997,
+        0.026839338333574596,
+        0.028141091419107346,
+        0.0230756686245296,
+        0.028081984043050606,
+        0.022543901939219235,
+        0.022593906915191444,
+        0.026555357364290776,
+        0.03065880602986077,
+        0.023222590019723193,
+        0.02377974859858217,
+        0.020734200944863352,
+        0.028310118778627495,
+        0.029506699297292428
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -8.528176307678223,
+        339.0458984375,
+        0
+      ],
+      "background_only": [
+        -8.992026329040527,
+        1692.7855224609375,
+        0
+      ]
     }
   },
   {
     "run": 21,
-    "h2_eligible": true,
     "archive": "EXP_21.zip",
-    "bytes": 88166304,
+    "bytes": 77950346,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -15.857969284057617,
-        1917.08203125,
-        0
-      ],
-      "empirical_row_gain": [
-        -9.144502639770508,
-        452.5783996582031,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -7282,14 +8642,35 @@
       "equivalence_ratio": 0.4,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -7645,35 +9026,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.018505026294111306,
+      "omitted_positive_signal_fraction_median": 0.025828447450731158,
+      "omitted_positive_signal_fraction_max": 0.034481496280592626,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.025656839187867337,
+        0.018505026294111306,
+        0.020905900711289054,
+        0.028308511354098065,
+        0.027814645031261524,
+        0.02714030719574448,
+        0.034481496280592626,
+        0.02878602346648148,
+        0.02798996976117336,
+        0.023886749922657973,
+        0.02816653437481092,
+        0.022638498413397178,
+        0.0259937341481661,
+        0.024925199450064203,
+        0.029579542902861942,
+        0.022556841188047343,
+        0.021308799848109194,
+        0.021180597765761703,
+        0.028917858206440928,
+        0.026532914202066882,
+        0.02566316075329622,
+        0.02372119334803973,
+        0.024364848861802256,
+        0.022810024813912005,
+        0.023036028578403155,
+        0.021341511918331234,
+        0.033629759572961444,
+        0.03206093893104427,
+        0.027317398804063243,
+        0.026595542694258387,
+        0.032360659938037446,
+        0.02444046231119458
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -8.827499389648438,
+        450.4123840332031,
+        0
+      ],
+      "background_only": [
+        -15.157419204711914,
+        1899.058349609375,
+        0
+      ]
     }
   },
   {
     "run": 22,
-    "h2_eligible": true,
     "archive": "EXP_22.zip",
-    "bytes": 90829739,
+    "bytes": 80160234,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -19.565414428710938,
-        1669.7701416015625,
-        0
-      ],
-      "empirical_row_gain": [
-        -9.590363502502441,
-        408.8985290527344,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -7686,14 +9119,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -8057,35 +9511,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.024461035361728334,
+      "omitted_positive_signal_fraction_median": 0.03365978185222175,
+      "omitted_positive_signal_fraction_max": 0.04553062900873823,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03447498393950543,
+        0.025018940233725615,
+        0.035375945854430824,
+        0.02579152870026598,
+        0.036189769501729065,
+        0.03999223761713333,
+        0.039514589602965444,
+        0.03033180717861975,
+        0.03415821420964458,
+        0.03752862728533163,
+        0.04553062900873823,
+        0.03953424011522756,
+        0.030913596628548506,
+        0.03355743870671773,
+        0.024461035361728334,
+        0.03316162890967493,
+        0.02720806299761064,
+        0.035430764653468484,
+        0.030683941825687903,
+        0.03339746354129268,
+        0.037858504209093626,
+        0.03086963326443692,
+        0.03590531468344388,
+        0.02956303580272528,
+        0.03817607267261311,
+        0.02961895930046404,
+        0.03815109793515487,
+        0.03376212499772577,
+        0.03262004702486421,
+        0.03957378246098537,
+        0.03232194453143671,
+        0.029614556804428042
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -9.599770545959473,
+        403.1145935058594,
+        0
+      ],
+      "background_only": [
+        -19.70805549621582,
+        1688.819091796875,
+        0
+      ]
     }
   },
   {
     "run": 23,
-    "h2_eligible": true,
     "archive": "EXP_23.zip",
-    "bytes": 86621300,
+    "bytes": 76063746,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -13.41469669342041,
-        2408.14599609375,
-        0
-      ],
-      "empirical_row_gain": [
-        -10.04518985748291,
-        752.7827758789062,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -8098,14 +9604,35 @@
       "equivalence_ratio": 0.5,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -8478,35 +10005,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.026112465876254237,
+      "omitted_positive_signal_fraction_median": 0.031689142668926654,
+      "omitted_positive_signal_fraction_max": 0.04433158342479661,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.031452999788723485,
+        0.03211405088251065,
+        0.03861491307916888,
+        0.02922662958621117,
+        0.034927042216024884,
+        0.03308272482990903,
+        0.02673739250644993,
+        0.028263173434831902,
+        0.02687254508170813,
+        0.04433158342479661,
+        0.03019339610516169,
+        0.035947830058112556,
+        0.02996671344623341,
+        0.034099877851146376,
+        0.030069348767060453,
+        0.02985015777859514,
+        0.030671356892824592,
+        0.032607064926137186,
+        0.036775895825575576,
+        0.02866121335281771,
+        0.031126741874859358,
+        0.033640872479197066,
+        0.03609579632087361,
+        0.03192528554912983,
+        0.03008805057032975,
+        0.026112465876254237,
+        0.037326363836098615,
+        0.02689273539671938,
+        0.030269014053158932,
+        0.036194627462011825,
+        0.03260166223147488,
+        0.03989980357375476
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -8.183233261108398,
+        753.605712890625,
+        0
+      ],
+      "background_only": [
+        -14.204338073730469,
+        2423.466064453125,
+        0
+      ]
     }
   },
   {
     "run": 24,
-    "h2_eligible": true,
     "archive": "EXP_24.zip",
-    "bytes": 85897861,
+    "bytes": 75343423,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -10.37572193145752,
-        2309.338134765625,
-        0
-      ],
-      "empirical_row_gain": [
-        -7.910299301147461,
-        740.9497680664062,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -8519,14 +10098,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -8905,35 +10505,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.02252467421898874,
+      "omitted_positive_signal_fraction_median": 0.0374962904355388,
+      "omitted_positive_signal_fraction_max": 0.05319258340799121,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.05319258340799121,
+        0.033419251955016535,
+        0.0366368744266123,
+        0.0396840659246292,
+        0.03470567974870487,
+        0.02671641304947543,
+        0.04305711067192094,
+        0.036159929301359396,
+        0.03840432136356878,
+        0.037509248908077795,
+        0.034848064681806595,
+        0.03682734972599316,
+        0.02994775939998576,
+        0.02252467421898874,
+        0.038740992415914784,
+        0.04354360972927558,
+        0.03748333196299981,
+        0.036529481125868846,
+        0.047734743156091594,
+        0.03790229132975754,
+        0.034647105648442554,
+        0.04265668321834852,
+        0.03600777952585947,
+        0.03981146034043311,
+        0.04290089376568786,
+        0.03674872651298423,
+        0.03311608041195897,
+        0.04051754249455184,
+        0.03439854119149404,
+        0.037750914676065464,
+        0.04513436636295425,
+        0.04511090396927288
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -7.1876020431518555,
+        748.5457153320312,
+        0
+      ],
+      "background_only": [
+        -9.729755401611328,
+        2298.807861328125,
+        0
+      ]
     }
   },
   {
     "run": 25,
-    "h2_eligible": true,
     "archive": "EXP_25.zip",
-    "bytes": 87073947,
+    "bytes": 76777317,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -5.704893112182617,
-        2253.95556640625,
-        0
-      ],
-      "empirical_row_gain": [
-        -7.381278991699219,
-        495.3335876464844,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -8946,14 +10598,35 @@
       "equivalence_ratio": 0.5,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -9320,35 +10993,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.021132630409139586,
+      "omitted_positive_signal_fraction_median": 0.02539055832020018,
+      "omitted_positive_signal_fraction_max": 0.04268109757023708,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.026095207653474013,
+        0.02927270727209907,
+        0.0247046479138607,
+        0.027439426229523146,
+        0.021132630409139586,
+        0.022717289118965513,
+        0.025151450486361856,
+        0.025949995664535815,
+        0.028545785638455282,
+        0.023034544149762977,
+        0.03123628549457668,
+        0.02273701762456834,
+        0.02214702653770891,
+        0.024748542083373865,
+        0.026376458281675695,
+        0.021556645442326532,
+        0.025475011691413932,
+        0.02327496629601445,
+        0.02530610494898643,
+        0.030391277324695785,
+        0.025050054028460222,
+        0.027967035143155884,
+        0.023778279682335757,
+        0.023328604942846384,
+        0.03171535926461995,
+        0.022579275496880605,
+        0.028836367843365327,
+        0.03906792517150283,
+        0.02730007716392757,
+        0.022402642909248715,
+        0.04111417371467391,
+        0.04268109757023708
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -8.388141632080078,
+        494.7834167480469,
+        0
+      ],
+      "background_only": [
+        -7.805784225463867,
+        2263.35009765625,
+        0
+      ]
     }
   },
   {
     "run": 26,
-    "h2_eligible": true,
     "archive": "EXP_26.zip",
-    "bytes": 84412803,
+    "bytes": 74254277,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -6.7308502197265625,
-        2547.519287109375,
-        0
-      ],
-      "empirical_row_gain": [
-        -7.103826999664307,
-        760.7706909179688,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -9361,14 +11086,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -9736,35 +11482,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.01717308968642259,
+      "omitted_positive_signal_fraction_median": 0.023156945670254662,
+      "omitted_positive_signal_fraction_max": 0.03678808683814547,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.021232030547708114,
+        0.026813858960442454,
+        0.024797452506971008,
+        0.023362493861007978,
+        0.02561073766924928,
+        0.022100902308048426,
+        0.02245305754177046,
+        0.023561921759639854,
+        0.021601832567678347,
+        0.02161734714680511,
+        0.02169627664619648,
+        0.02225620121320479,
+        0.024382309512883782,
+        0.02196701006340414,
+        0.022763564901601304,
+        0.022893656057030455,
+        0.029549622082274858,
+        0.021843072117227295,
+        0.01717308968642259,
+        0.023855409209316395,
+        0.02856386390564851,
+        0.022951397479501347,
+        0.025130733873305174,
+        0.02343086220494689,
+        0.02286078403917921,
+        0.02477656676674482,
+        0.02545131734925919,
+        0.024686466542272897,
+        0.022414462270781182,
+        0.03678808683814547,
+        0.01919747377791628,
+        0.0267319040481963
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -7.6572747230529785,
+        768.0841674804688,
+        0
+      ],
+      "background_only": [
+        -5.632757663726807,
+        2549.26953125,
+        0
+      ]
     }
   },
   {
     "run": 27,
-    "h2_eligible": true,
     "archive": "EXP_27.zip",
-    "bytes": 102655184,
+    "bytes": 91694727,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -37.87648010253906,
-        638.322998046875,
-        0
-      ],
-      "empirical_row_gain": [
-        -19.47019386291504,
-        168.8536376953125,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -9777,14 +11575,35 @@
       "equivalence_ratio": 0.5,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -10104,35 +11923,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.025912996451572363,
+      "omitted_positive_signal_fraction_median": 0.0379637268989687,
+      "omitted_positive_signal_fraction_max": 0.052523769563308814,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.03013824702533831,
+        0.025912996451572363,
+        0.03158828221653079,
+        0.052523769563308814,
+        0.052462967727594303,
+        0.03395182650029238,
+        0.036532087435659874,
+        0.04090049916755332,
+        0.044455212790866956,
+        0.05227526904709163,
+        0.03827230607199226,
+        0.036651299322737564,
+        0.03186361140165892,
+        0.05095912362709118,
+        0.03960518588441573,
+        0.03373399628307075,
+        0.03874404203648705,
+        0.04618026716267413,
+        0.04564358079213252,
+        0.028601224420633228,
+        0.04002071647863405,
+        0.03168478542501509,
+        0.03771472924933694,
+        0.03436842204250805,
+        0.02987350824908266,
+        0.049370733540066436,
+        0.031429710791931735,
+        0.03202080166703949,
+        0.038384383099723536,
+        0.03821272454860046,
+        0.03384670567620657,
+        0.03927079280351767
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -19.709747314453125,
+        168.85379028320312,
+        0
+      ],
+      "background_only": [
+        -38.339195251464844,
+        638.323486328125,
+        0
+      ]
     }
   },
   {
     "run": 28,
-    "h2_eligible": true,
     "archive": "EXP_28.zip",
-    "bytes": 96952359,
+    "bytes": 85922773,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -47.94168472290039,
-        874.3189086914062,
-        0
-      ],
-      "empirical_row_gain": [
-        -19.40406608581543,
-        225.2736358642578,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -10145,14 +12016,35 @@
       "equivalence_ratio": 0.45,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -10482,35 +12374,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.021324641217417107,
+      "omitted_positive_signal_fraction_median": 0.03136433041633872,
+      "omitted_positive_signal_fraction_max": 0.04677172258478104,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.021324641217417107,
+        0.04071784845547899,
+        0.033638051986105415,
+        0.028612881574415293,
+        0.0409240442471684,
+        0.03783079338401696,
+        0.044540077794137115,
+        0.03085894716651631,
+        0.025151160554058527,
+        0.03225268360545557,
+        0.026650255227313343,
+        0.03645365314856114,
+        0.029710863648466746,
+        0.02718362516973571,
+        0.029705168427583837,
+        0.03898560736159486,
+        0.02694994295484791,
+        0.03134386425945113,
+        0.03667582403191044,
+        0.030746189655532784,
+        0.031384796573226306,
+        0.03035431477752745,
+        0.027891688479147234,
+        0.04067074894092881,
+        0.04677172258478104,
+        0.0394182330545641,
+        0.029097235575560675,
+        0.030988031430375377,
+        0.03122931060471075,
+        0.0321260358425138,
+        0.033115785075053826,
+        0.03534957545922295
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -20.974899291992188,
+        225.443359375,
+        0
+      ],
+      "background_only": [
+        -51.82295608520508,
+        874.9776000976562,
+        0
+      ]
     }
   },
   {
     "run": 29,
-    "h2_eligible": true,
     "archive": "EXP_29.zip",
-    "bytes": 94475607,
+    "bytes": 83894960,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -25.058713912963867,
-        1109.815673828125,
-        0
-      ],
-      "empirical_row_gain": [
-        -13.387603759765625,
-        280.7459411621094,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -10523,14 +12467,35 @@
       "equivalence_ratio": 0.4,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       1.0,
       1.0,
       1.0,
@@ -10850,35 +12815,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.020938869244340474,
+      "omitted_positive_signal_fraction_median": 0.028315431359298343,
+      "omitted_positive_signal_fraction_max": 0.03586685906970012,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.026373709116131135,
+        0.0324429467315828,
+        0.024234907752883984,
+        0.02699333943020728,
+        0.020938869244340474,
+        0.029083715229442707,
+        0.030462004596720903,
+        0.031461109761962106,
+        0.027068488106475976,
+        0.0327120766557154,
+        0.028674667370711622,
+        0.024476933944248488,
+        0.03087477877451902,
+        0.02615807530329224,
+        0.03157296919204846,
+        0.024547608185229743,
+        0.02856346940395536,
+        0.026120034754585523,
+        0.029586947676257736,
+        0.02657965910232399,
+        0.025348958554770148,
+        0.033223078169620224,
+        0.03586685906970012,
+        0.02888972386803901,
+        0.025896245952822836,
+        0.030648920250680136,
+        0.034625394758308926,
+        0.02751600505811407,
+        0.028067393314641323,
+        0.027128372428342883,
+        0.02749183367650983,
+        0.032634380560667836
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -13.886516571044922,
+        275.9637756347656,
+        0
+      ],
+      "background_only": [
+        -25.226133346557617,
+        1087.723876953125,
+        0
+      ]
     }
   },
   {
     "run": 30,
-    "h2_eligible": true,
     "archive": "EXP_30.zip",
-    "bytes": 91909729,
+    "bytes": 81716441,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -46.28130340576172,
-        1184.518798828125,
-        0
-      ],
-      "empirical_row_gain": [
-        -14.539971351623535,
-        236.9037628173828,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -10891,14 +12908,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.8116355538368225,
       0.805597186088562,
       0.8048450946807861,
@@ -11207,35 +13245,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.013107079442939474,
+      "omitted_positive_signal_fraction_median": 0.01858422444836436,
+      "omitted_positive_signal_fraction_max": 0.0221845261240932,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.018592911556539336,
+        0.02202289526729783,
+        0.019814596524608163,
+        0.018575537340189383,
+        0.017137391066856657,
+        0.019264667177334903,
+        0.022070477266114497,
+        0.019833563185899773,
+        0.020504910934780737,
+        0.0191512551967442,
+        0.0221845261240932,
+        0.01756845301292729,
+        0.01667612251795932,
+        0.018466070296349297,
+        0.01918256434232188,
+        0.018485704608196464,
+        0.014813685472758988,
+        0.018937336519110847,
+        0.01636305273392376,
+        0.015406752782865874,
+        0.016273157106552548,
+        0.019832859892286475,
+        0.021654901907945136,
+        0.018992323510890027,
+        0.014863609018657763,
+        0.019728310253684676,
+        0.013107079442939474,
+        0.018242706160648842,
+        0.019023515906870604,
+        0.014728194167170026,
+        0.015419586801927813,
+        0.017910946957467203
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -13.803342819213867,
+        240.0303192138672,
+        0
+      ],
+      "background_only": [
+        -45.62134552001953,
+        1200.151611328125,
+        0
+      ]
     }
   },
   {
     "run": 31,
-    "h2_eligible": true,
     "archive": "EXP_31.zip",
-    "bytes": 91965427,
+    "bytes": 81601737,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -10.273965835571289,
-        1291.6866455078125,
-        0
-      ],
-      "empirical_row_gain": [
-        -13.116606712341309,
-        273.5790100097656,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -11248,14 +13338,35 @@
       "equivalence_ratio": 0.35,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.8558833599090576,
       0.8558833599090576,
       0.8558833599090576,
@@ -11564,35 +13675,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.016270612954903025,
+      "omitted_positive_signal_fraction_median": 0.021844231780896846,
+      "omitted_positive_signal_fraction_max": 0.03016879207467937,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.021485229197911647,
+        0.017878672817875547,
+        0.025467162757258816,
+        0.024645728476952514,
+        0.02334151560590613,
+        0.022351273570277733,
+        0.024733995771403606,
+        0.03016879207467937,
+        0.019958649599533505,
+        0.01665851542452605,
+        0.024028255444618965,
+        0.017876730185479722,
+        0.022505096503573345,
+        0.019615239849789367,
+        0.017505580558216865,
+        0.020892420215334072,
+        0.01824830585108334,
+        0.027750706471083738,
+        0.02278500027522085,
+        0.02220323436388205,
+        0.017040257972235243,
+        0.02725566820598215,
+        0.02418938830461205,
+        0.016270612954903025,
+        0.022645783853783154,
+        0.020983277561644583,
+        0.023144066890074318,
+        0.01746623688021284,
+        0.02113738339872522,
+        0.01811920632785179,
+        0.02685694903240845,
+        0.02114796327104096
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -14.169968605041504,
+        272.7463073730469,
+        0
+      ],
+      "background_only": [
+        -11.13059139251709,
+        1294.357421875,
+        0
+      ]
     }
   },
   {
     "run": 32,
-    "h2_eligible": true,
     "archive": "EXP_32.zip",
-    "bytes": 94858938,
+    "bytes": 84355351,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -18.519580841064453,
-        1099.656982421875,
-        0
-      ],
-      "empirical_row_gain": [
-        -14.573330879211426,
-        219.93136596679688,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -11605,14 +13768,35 @@
       "equivalence_ratio": 0.37,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.7477140426635742,
       0.7477140426635742,
       0.7477140426635742,
@@ -11921,35 +14105,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.015593643149560327,
+      "omitted_positive_signal_fraction_median": 0.020662256229223457,
+      "omitted_positive_signal_fraction_max": 0.030817956846658976,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.02045878640362485,
+        0.02979175240105479,
+        0.019975943982515197,
+        0.021666351523842962,
+        0.030134889287620217,
+        0.02604693033865766,
+        0.02173336267357419,
+        0.021680722285093122,
+        0.020402138323795563,
+        0.015593643149560327,
+        0.01678649226655928,
+        0.021319662240771888,
+        0.01877980457480081,
+        0.017377610705155512,
+        0.023327634433277216,
+        0.020549701151536242,
+        0.018074307032562752,
+        0.01967743676055149,
+        0.024903348394267468,
+        0.017590861065456934,
+        0.019466334809903823,
+        0.018123864139752796,
+        0.018403971129711497,
+        0.020479000606627662,
+        0.021860585486516704,
+        0.024402378631755622,
+        0.020338143538811543,
+        0.021715298215182057,
+        0.020774811306910675,
+        0.020975591707825904,
+        0.029988052726229193,
+        0.030817956846658976
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -14.502890586853027,
+        219.96644592285156,
+        0
+      ],
+      "background_only": [
+        -19.529876708984375,
+        1099.832275390625,
+        0
+      ]
     }
   },
   {
     "run": 33,
-    "h2_eligible": true,
     "archive": "EXP_33.zip",
-    "bytes": 108238329,
+    "bytes": 97786173,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -37.397743225097656,
-        368.7444763183594,
-        0
-      ],
-      "empirical_row_gain": [
-        -18.17609977722168,
-        107.97330474853516,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -11962,14 +14198,35 @@
       "equivalence_ratio": 0.55,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.8663715124130249,
       0.8663715124130249,
       0.8663715124130249,
@@ -12278,35 +14535,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.024596901023625835,
+      "omitted_positive_signal_fraction_median": 0.03582626092609696,
+      "omitted_positive_signal_fraction_max": 0.05609658651311692,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.05609658651311692,
+        0.03417762913211716,
+        0.0355953107538573,
+        0.035028375300425484,
+        0.034395245427563594,
+        0.029059142019125246,
+        0.040332291066520115,
+        0.03151375573121402,
+        0.04591696156853351,
+        0.0347127365644691,
+        0.034253771368938646,
+        0.0442166373289835,
+        0.030576867247470666,
+        0.027254009202788546,
+        0.03161707078934281,
+        0.03118865843223086,
+        0.04703219341537255,
+        0.03824406980251578,
+        0.02907836700985743,
+        0.04346848730944525,
+        0.02570928928134372,
+        0.03505017031061692,
+        0.045546345969064636,
+        0.03712653116774456,
+        0.039975093122785056,
+        0.04090196604784094,
+        0.03827873564155191,
+        0.024596901023625835,
+        0.05246921615275289,
+        0.049734477315554054,
+        0.04191585977095609,
+        0.036057211098336615
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -19.531221389770508,
+        108.35169982910156,
+        0
+      ],
+      "background_only": [
+        -37.63337326049805,
+        374.38592529296875,
+        0
+      ]
     }
   },
   {
     "run": 34,
-    "h2_eligible": true,
     "archive": "EXP_34.zip",
-    "bytes": 95216389,
+    "bytes": 84375750,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -47.2166862487793,
-        789.0699462890625,
-        0
-      ],
-      "empirical_row_gain": [
-        -31.834508895874023,
-        157.81398010253906,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -12319,14 +14628,35 @@
       "equivalence_ratio": 0.35,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.6969597339630127,
       0.6969597339630127,
       0.7016544938087463,
@@ -12635,35 +14965,87 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.014675610616827182,
+      "omitted_positive_signal_fraction_median": 0.020762868069325056,
+      "omitted_positive_signal_fraction_max": 0.03198168714036854,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.020736367387168636,
+        0.020930834032224566,
+        0.021131603285010063,
+        0.031225953871740608,
+        0.020243406194420888,
+        0.02085982172618202,
+        0.016941468761766842,
+        0.026735859240913713,
+        0.018844603871794017,
+        0.02352637652133762,
+        0.02431191132030265,
+        0.01753997898981524,
+        0.020029797473482606,
+        0.019015495642352307,
+        0.022290800097621,
+        0.02078936875148148,
+        0.03198168714036854,
+        0.024242261831444057,
+        0.023335671211755237,
+        0.02218246396753381,
+        0.018244820765922147,
+        0.01882947620325819,
+        0.017055778196626566,
+        0.01840141265811035,
+        0.019418964199947753,
+        0.018173646897754477,
+        0.014675610616827182,
+        0.021780169472818738,
+        0.01951360002350708,
+        0.019282644149077866,
+        0.023367309855920514,
+        0.020938240996727624
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -30.53843879699707,
+        159.41659545898438,
+        0
+      ],
+      "background_only": [
+        -47.30259704589844,
+        797.0830688476562,
+        0
+      ]
     }
   },
   {
     "run": 35,
-    "h2_eligible": true,
     "archive": "EXP_35.zip",
-    "bytes": 101563620,
+    "bytes": 91116496,
     "shape_hw": [
       256,
       512
     ],
-    "source_frames": 600,
-    "processed_frames": 600,
-    "staged_source_members_verified": true,
-    "qc_pre_min_max_constant_count": {
-      "background_only": [
-        -23.855113983154297,
-        3805.211669921875,
-        0
-      ],
-      "empirical_row_gain": [
-        -16.540903091430664,
-        1069.126708984375,
-        0
-      ]
-    },
+    "geometry_version": "psi-square-v2",
     "conditions": {
       "raw_shape_hw": [
         272,
@@ -12676,14 +15058,35 @@
       "equivalence_ratio": 0.33,
       "nominal_raw_mm_per_pixel": 0.25,
       "nominal_output_mm_per_pixel_xy": [
-        0.28125,
+        0.265625,
         0.265625
       ]
     },
-    "source_member_count": 600,
-    "first_frame": 1,
-    "last_frame": 600,
-    "profile": [
+    "geometry": {
+      "native_width": 576,
+      "native_height": 272,
+      "native_nominal_mm_per_pixel": 0.25,
+      "crop_x0": 16,
+      "crop_y0": 0,
+      "crop_x1_exclusive": 560,
+      "crop_y1_exclusive": 272,
+      "crop_width": 544,
+      "crop_height": 272,
+      "output_width": 512,
+      "output_height": 256,
+      "source_pixels_per_output_x": 1.0625,
+      "source_pixels_per_output_y": 1.0625,
+      "output_nominal_mm_per_pixel_x": 0.265625,
+      "output_nominal_mm_per_pixel_y": 0.265625,
+      "legacy_pitch_x_over_y": 1.0588235294117647,
+      "legacy_pitch_anisotropy_percent": 5.882352941176472,
+      "corrected_pitch_x_over_y": 1.0,
+      "crop_mode": "centered_maximal_integer_2_to_1",
+      "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+    },
+    "source_doi": "10.5281/zenodo.19232160",
+    "source_archive_md5": "cc575dd110b4e8c7688504ee5c5bff03",
+    "gain": [
       0.6075531244277954,
       0.6075531244277954,
       0.6075531244277954,
@@ -12992,9 +15395,76 @@
       580,
       600
     ],
+    "crop_boundary_qc": {
+      "sampled_frames": 32,
+      "positive_signal_frames": 32,
+      "omitted_positive_signal_fraction_min": 0.01595032168649063,
+      "omitted_positive_signal_fraction_median": 0.022312880636015383,
+      "omitted_positive_signal_fraction_max": 0.04338696883978435,
+      "omitted_positive_signal_fraction_per_sample": [
+        0.02213915881310963,
+        0.030333030038116746,
+        0.021274370587994376,
+        0.020689080014168307,
+        0.02765332704416163,
+        0.026825695396757374,
+        0.016352553438300357,
+        0.019511037511674947,
+        0.016386446460089642,
+        0.022486602458921135,
+        0.0318140013786191,
+        0.034002315520296006,
+        0.034996945531931785,
+        0.03016773661492071,
+        0.025872445379636025,
+        0.019227919646631245,
+        0.019494317189157655,
+        0.04338696883978435,
+        0.018127912816542472,
+        0.019693585240117325,
+        0.02340767425264422,
+        0.025968847664282063,
+        0.019517281557214976,
+        0.026889486707524196,
+        0.016517752615534776,
+        0.01860604421205192,
+        0.02724546361857226,
+        0.038112365401697525,
+        0.01595032168649063,
+        0.0192290682101087,
+        0.02992871211171749,
+        0.01806660729523004
+      ],
+      "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+    },
+    "roi_xyxy": [
+      16,
+      0,
+      560,
+      272
+    ],
+    "source_frames": 600,
+    "processed_frames": 600,
     "variant_counts": {
-      "background_only": 600,
-      "empirical_row_gain": 600
+      "empirical_row_gain": 600,
+      "background_only": 600
+    },
+    "primary_variant": "empirical_row_gain",
+    "control_variant": "background_only",
+    "profile_kind": "empirical row q90; not independent optical flat-field",
+    "crop_kind": "geometry-only centered crop; not recovered 2024 physical ROI",
+    "verified_frame_overlap": false,
+    "qc_pre_min_max_constant_count": {
+      "empirical_row_gain": [
+        -21.501556396484375,
+        986.6307373046875,
+        0
+      ],
+      "background_only": [
+        -24.123945236206055,
+        3511.363037109375,
+        0
+      ]
     }
   }
 ]
