@@ -23,6 +23,6 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 
 Birinci sürümde arka plan çıkarımı ana çıktıydı. Yeni sürüm, aynı geometriye sahip ampirik düzeltmeli ana set ve yalnızca arka planı çıkarılmış kontrol seti kullanır. Özgün lazer profili ve kırpma koordinatları yayımlanmadığından 2024 ön işlemesi birebir tekrarlanmış değildir. Hedefli taramada doğrulanmış ortak kare bulunmamış olsa da tam bağımsızlık kanıtlanmamıştır.
 
-İşlenmiş görüntü arşivleri ve BLASTNet orta düzlem verileri [v2 Release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) üzerinden sunulur; Git geçmişine eklenmez. [Depodaki dosya envanteri](psi/processed/file_inventory.csv) güncel indirme bağlantılarını içerir; Release içindeki taslak aşamasında oluşturulan kopyanın bağlantıları eski kalmış olabilir. Özgün veri setleri SOURCES.md bağlantılarında bulunur. İşlenmiş çıktılar teknik kılavuzla yeniden üretilebilir.
+İşlenmiş görüntü arşivleri ve BLASTNet orta düzlem verileri [v2 Release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) üzerinden sunulur; Git geçmişine eklenmez. [Depodaki dosya envanteri](psi/processed/file_inventory.csv) güncel indirme bağlantılarını içerir. [Release içindeki envanter](https://github.com/MEnsar55/flame-front/releases/download/phase1-data-v2/file_inventory.csv) de güncellenip doğrulandı. Özgün veri setleri SOURCES.md bağlantılarında bulunur. İşlenmiş çıktılar teknik kılavuzla yeniden üretilebilir.
 
 [Veri kaynakları, atıflar ve lisanslar](DATA_LICENSES.md).
