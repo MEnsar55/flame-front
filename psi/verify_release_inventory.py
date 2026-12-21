@@ -17,7 +17,7 @@ for r in rows:
     assert asset['digest']=='sha256:'+r['sha256'],r['file']
     r['bytes']=asset['size']
     r['release_sha256']=asset['digest'].removeprefix('sha256:')
-    r['release_url']=asset['browser_download_url']
+    r['release_url']=f'https://github.com/MEnsar55/flame-front/releases/download/{a.tag}/{r["file"]}'
 assert sum(int(r['original_frames']) for r in rows)==24400
 assert sum(int(r['background_only_png'])+int(r['empirical_png']) for r in rows)==48800
 a.output.mkdir(parents=True,exist_ok=True)

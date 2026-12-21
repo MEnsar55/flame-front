@@ -1,9 +1,9 @@
 # Data attribution and licenses / Veri atıfları ve lisansları
 
 ## PSI OH-PLIF
-Faldella, F.; Kim, T.; Doll, U.; Jansohn, P., supplementary data to DOI 10.1016/j.ijhydene.2024.07.282. Copyright Paul Scherrer Institute. Source: https://doi.org/10.5281/zenodo.19232160. The deposited README and record metadata specify [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Modified data: background subtraction, optional empirical row-gain correction, resizing and grayscale quantization. The processed PSI imagery and derived data retain CC BY-SA 4.0.
+Faldella, F.; Kim, T.; Doll, U.; Jansohn, P., supplementary data to DOI 10.1016/j.ijhydene.2024.07.282. Copyright Paul Scherrer Institute. Source: https://doi.org/10.5281/zenodo.19232160. The deposited README and record metadata specify [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Modified data: background subtraction, empirical row-gain correction in the v2 primary variant, centered 2:1 crop, isotropic resizing and grayscale quantization. The processed PSI imagery and derived data retain CC BY-SA 4.0.
 
-PSI işlenmiş verileri arka plan çıkarımı, isteğe bağlı ampirik satır düzeltmesi, yeniden boyutlandırma ve gri ton dönüşümü içerir. Türetilmiş veriler CC BY-SA 4.0 lisansındadır.
+PSI işlenmiş verileri arka plan çıkarımı, v2 ana setinde ampirik satır düzeltmesi, merkezden 2:1 kırpma, eşit eksen ölçeklendirmesi ve gri ton dönüşümü içerir. Türetilmiş veriler CC BY-SA 4.0 lisansındadır.
 
 ## BLASTNet
 Quentin Malé, Premixed Flame H2-Air DNS in Slot Burner, phi = 0.5. Source: https://blastnet.github.io/premixed_slot_flame_h2air. BLASTNet lists its dataset license as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) at https://blastnet.github.io/datasets. Modified data: middle-plane extraction and packaging of five snapshots. Derived slices retain CC BY-NC-SA 4.0; no commercial-use permission is granted.

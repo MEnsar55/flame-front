@@ -8,7 +8,7 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 
 | Adım | Sonuç |
 |---|---|
-| 1. Temel model | Attention U-Net VGG16, 10 resmî test karesi; ortalama IoU 0,73485 (makale: 0,735). |
+| 1. Temel model | Attention U-Net VGG16, 10 resmî test karesi; iki sınıflı ortalama IoU 0,73485 (makale: 0,735); yalnızca alev sınıfı IoU 0,48537. |
 | 2. Deney verisi | 34 PSI deneyinden 24.400 ham kare yeniden işlendi; nominal kare piksel geometrisine sahip 48.800 gri tonlu 512 × 256 PNG doğrulandı. |
 | 3. Simülasyon | BLASTNet φ = 0,5 tam arşivi indirildi ve 80 dosyanın tamamı doğrulandı. Beş ana ait 15 fiziksel alanın orta düzlem kesitleri hazırlandı. |
 
@@ -18,6 +18,7 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 - `psi/`: işleme kodu, arka plan ortalamaları, kare listesi ve kalite kontrolleri.
 - `overlap/`: koşul karşılaştırması ve hedefli kare örtüşme taraması.
 - `dns_full/`: tam arşiv denetimi ve orta düzlem kesit kodu.
+- [Son teslim kontrolleri](FINAL_CHECKS.md)
 - [Teknik kılavuz](TECHNICAL_GUIDE_EN.md) | [Kaynak bağlantıları](SOURCES.md).
 
 Birinci sürümde arka plan çıkarımı ana çıktıydı. Yeni sürüm, aynı geometriye sahip ampirik düzeltmeli ana set ve yalnızca arka planı çıkarılmış kontrol seti kullanır. Özgün lazer profili ve kırpma koordinatları yayımlanmadığından 2024 ön işlemesi birebir tekrarlanmış değildir. Hedefli taramada doğrulanmış ortak kare bulunmamış olsa da tam bağımsızlık kanıtlanmamıştır.

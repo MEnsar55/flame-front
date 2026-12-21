@@ -1,4 +1,6 @@
-# İsteğe bağlı PSI görsel denemesi (ampirik)
+# Arşiv: v1 isteğe bağlı PSI görsel denemesi (ampirik)
+
+**Bu belge eski v1 yöntemini anlatır. Eğrilik hesabı için [geometrisi düzeltilmiş v2 yöntemini](GEOMETRY_V2.md) ve [v2 Release](https://github.com/MEnsar55/flame-front/releases/tag/phase1-data-v2) dosyalarını kullanın.**
 
 2024 çalışmasının kalibrasyon profili ve özgün ROI'si yayımlanan girdilerden çıkarılamadı. Bu nedenle önceki doğrulanmış kalibrasyon boru hattı değişmedi. Yeni komut, gerçek ham PLIF arşivi mevcut olduğunda yalnızca keşif için, bütün görüş alanını koruyarak 512×256 boyuta dönüştürür; ayrı **arka plan çıkarılmış** ve **ampirik satır kazancıyla düzeltilmiş** dosyaları yazar. Ampirik profil her deneyden eşit aralıklarla seçilen en çok 32 karenin, arka plan çıkarıldıktan sonraki satır içi %90'lık dilimlerinin medyanıdır; 17 satırlık medyanla yumuşatılır. Medyanın %20’sinin altındaki düşük destekli satırlar işaretlenir ve kazanç 1 (düzeltmesiz) bırakılır. %20–45 aralığında geçiş yumuşatılır. Yaygın zayıf destekte düzeltme üretilmez. Bu istatistik optik kazanç dışında fiziksel alev yapısını da yansıtabilir; doğrulanmış kalibrasyon yerine kullanılmamalıdır. Kırpma bilinmediğinden ampirik varyantta tam kamera alanı kullanılır; yayımlanan kırpma yeniden üretilmez.
 

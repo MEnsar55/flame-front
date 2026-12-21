@@ -21,3 +21,6 @@ python candidate_check.py /path/EXP_1_35_Plif.zip --run 16 --fl FL144 --indices 
 Görüntü konumu, ölçeği ve çevirme/orientasyon seçenekleri boyunca farklı bulanıklıklardan elde edilen yerel yapı korelasyonunu tarar. Çıktıdaki koordinatlar 128 piksele küçültülmüş yönlendirilmiş görüntüye aittir; fiziksel ölçüm değildir. Benzer yüksek skorlar oluşabilir; geometri tutarlılığı, karşılıklı benzersiz en iyi aday ve orijinal çözünürlükte bindirme ile doğrulamadan dışlama uygulanmaz. Aday bulunamaması, sınırlı aralık/ölçek taramasından dolayı örtüşme olmadığını kanıtlamaz. Ham data gelirse Plif.rec dosyaları ayrıca kamera koşulları ve çekim geçmişi işaretleri için incelenmelidir.
 
 Arşiv kayıt özeti: `plif_record_audit.json` ve `plif_record_comments.csv`. Hedefli taramaları yeniden çalıştırmak için `bash run_psi_screen.sh`, `bash run_psi_scaled_screen.sh`, sonra `python finalize_overlap.py`.
+
+
+Bilinen konumlu QA testi: Özgün Springer PNG'lerini yukarıdaki konuma çıkardıktan sonra `python test_candidate_check.py` çalıştırın. Bu test veri ekini gerektirir; sonuçları `planted_test_scores.csv` dosyasında bulunmaktadır.
