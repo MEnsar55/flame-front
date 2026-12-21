@@ -3,7 +3,7 @@ Limited parallelism, exact response ranges and published MD5 verification.
 """
 import concurrent.futures, hashlib, json, os, pathlib, re, subprocess, time, threading
 BASE=pathlib.Path(__file__).resolve().parent
-URL="https://zenodo.org/api/records/19232160/files/EXP_1_35_Plif.zip/content"
+URL=os.environ.get("PSI_PLIF_URL","https://zenodo.org/api/records/19232160/files/EXP_1_35_Plif.zip/content")
 SIZE=3703067811
 MD5="cc575dd110b4e8c7688504ee5c5bff03"
 UA="OpenAI Dot research assistant/1.0 (+https://openai.com)"

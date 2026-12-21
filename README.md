@@ -1,5 +1,7 @@
 # Flame Front Extraction — Phase 1
 
+**PSI geometry revision underway:** the original v1 images are retained for provenance only; do not use them for curvature. [Revision methods and tests](psi/GEOMETRY_V2.md).
+
 [Turkish / Türkçe](README.tr.md)
 
 This phase reproduces the published baseline, prepares experimental OH-PLIF images and checks the simulation dataset before subsequent flame-front analysis.
@@ -7,7 +9,7 @@ This phase reproduces the published baseline, prepares experimental OH-PLIF imag
 | Step | Result |
 |---|---|
 | 1. Baseline | Published Attention U-Net VGG16 evaluated on 10 official test images; mean IoU 0.73485 (published: 0.735). |
-| 2. Experimental data | 24,400 raw images from 34 PSI conditions processed; 48,800 grayscale 512 × 256 PNGs verified. |
+| 2. Experimental data | 24,400 raw images from 34 PSI conditions processed in v1; square-pixel v2 regeneration pending. V1 must not be used for curvature. |
 | 3. Simulation | Full BLASTNet φ = 0.5 archive downloaded and all 80 files verified; all 15 physical fields at five center-plane snapshots retained as a compact working dataset. |
 
 ## Results and reproduction
@@ -18,7 +20,7 @@ This phase reproduces the published baseline, prepares experimental OH-PLIF imag
 - `dns_full/`: validation of the complete archive and center-plane extraction code.
 - [Technical guide](TECHNICAL_GUIDE_EN.md) | [Source links](SOURCES.md)
 
-The background-subtracted PSI images are the primary experimental output. The alternative row-gain correction is exploratory. The published material does not provide the exact laser-sheet profile or crop coordinates, so this is not a pixel-identical reproduction of the 2024 preprocessing. The targeted overlap screen found no verified duplicate, but does not establish complete independence.
+In v1, background-subtracted images were primary and row-gain images exploratory. V2 uses geometry-matched empirical correction and background-only control. The published material does not provide the exact laser-sheet profile or crop coordinates, so this is not a pixel-identical reproduction of the 2024 preprocessing. The targeted overlap screen found no verified duplicate, but does not establish complete independence.
 
 The processed image archives and BLASTNet center-plane NPZ are separate deliverables, not stored in Git history. The original datasets are available through SOURCES.md and can be regenerated using the technical guide.
 

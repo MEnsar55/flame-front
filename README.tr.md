@@ -1,5 +1,7 @@
 # Alev Cephesi Çıkarımı — Faz 1
 
+**PSI geometri düzeltmesi sürüyor:** Birinci sürüm görüntüleri yalnızca izlenebilirlik içindir; eğrilik hesabında kullanılmamalıdır. [Yeni yöntem ve testler](psi/GEOMETRY_V2.md).
+
 [English](README.md)
 
 Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PLIF görüntüleri hazırlandı ve sonraki alev cephesi analizi için simülasyon verileri kontrol edildi.
@@ -18,7 +20,7 @@ Bu aşamada yayımlanmış temel model tekrar çalıştırıldı, deneysel OH-PL
 - `dns_full/`: tam arşiv denetimi ve orta düzlem kesit kodu.
 - [Teknik kılavuz](TECHNICAL_GUIDE_EN.md) | [Kaynak bağlantıları](SOURCES.md).
 
-Arka planı çıkarılmış PSI görüntüleri ana çıktıdır. Ampirik satır düzeltmesi ayrı bir karşılaştırma yöntemidir. Özgün lazer profili ve kırpma koordinatları yayımlanmadığından 2024 ön işlemesi birebir tekrarlanmış değildir. Hedefli taramada doğrulanmış ortak kare bulunmamış olsa da tam bağımsızlık kanıtlanmamıştır.
+Birinci sürümde arka plan çıkarımı ana çıktıydı. Yeni sürüm, aynı geometriye sahip ampirik düzeltmeli ana set ve yalnızca arka planı çıkarılmış kontrol seti kullanır. Özgün lazer profili ve kırpma koordinatları yayımlanmadığından 2024 ön işlemesi birebir tekrarlanmış değildir. Hedefli taramada doğrulanmış ortak kare bulunmamış olsa da tam bağımsızlık kanıtlanmamıştır.
 
 İşlenmiş görüntü arşivleri ve BLASTNet orta düzlem verileri ayrı teslim dosyalarıdır; Git geçmişine eklenmez. Özgün veri setleri SOURCES.md bağlantılarında bulunur. İşlenmiş çıktılar teknik kılavuzla yeniden üretilebilir.
 

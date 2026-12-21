@@ -1,0 +1,637 @@
+{
+  "source_archive_md5_verified": false,
+  "source_sample_members_crc_verified": true,
+  "raw_frames": 32,
+  "png_count": 64,
+  "geometry": {
+    "native_width": 592,
+    "native_height": 272,
+    "native_nominal_mm_per_pixel": 0.2424,
+    "crop_x0": 24,
+    "crop_y0": 0,
+    "crop_x1_exclusive": 568,
+    "crop_y1_exclusive": 272,
+    "crop_width": 544,
+    "crop_height": 272,
+    "output_width": 512,
+    "output_height": 256,
+    "source_pixels_per_output_x": 1.0625,
+    "source_pixels_per_output_y": 1.0625,
+    "output_nominal_mm_per_pixel_x": 0.25755,
+    "output_nominal_mm_per_pixel_y": 0.25755,
+    "legacy_pitch_x_over_y": 1.088235294117647,
+    "legacy_pitch_anisotropy_percent": 8.823529411764696,
+    "corrected_pitch_x_over_y": 1.0,
+    "crop_mode": "centered_maximal_integer_2_to_1",
+    "pixel_pitch_assumption": "nominal scalar calibration; isotropic source pixels assumed"
+  },
+  "profile_sample_scope": "first 32 CRC-verified raw EXP01 frames; full release uses uniformly spaced 32 frames per run",
+  "low_support_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "gain_min": 0.4550132751464844,
+  "gain_max": 5.0,
+  "crop_boundary_qc": {
+    "sampled_frames": 32,
+    "positive_signal_frames": 32,
+    "omitted_positive_signal_fraction_min": 0.0308931939708312,
+    "omitted_positive_signal_fraction_median": 0.04056780861015576,
+    "omitted_positive_signal_fraction_max": 0.05955471796842556,
+    "omitted_positive_signal_fraction_per_sample": [
+      0.03807369041080034,
+      0.04360433018493408,
+      0.03403482783194242,
+      0.04033895567269024,
+      0.046093486840961276,
+      0.03502258865862627,
+      0.04017998611634737,
+      0.04112286532385791,
+      0.04567749712714919,
+      0.04273835225462172,
+      0.03342739635834624,
+      0.04797992389073414,
+      0.04074696804082784,
+      0.04343103197821381,
+      0.03545713613912572,
+      0.04350164225141162,
+      0.04094319981659389,
+      0.03344414924701768,
+      0.0308931939708312,
+      0.04134857971999155,
+      0.040388649179483684,
+      0.05955471796842556,
+      0.04689597596524845,
+      0.044903481112218785,
+      0.03704896393313538,
+      0.04019528288312109,
+      0.033643922172054336,
+      0.032180939230471294,
+      0.045132665596267205,
+      0.04025856295349907,
+      0.041796240510138555,
+      0.032022948008171764
+    ],
+    "interpretation": "descriptive signal loss only; positive camera noise contributes; exclude boundary-touching flame segments from curvature analysis"
+  },
+  "checks": [
+    {
+      "member": "EXP_1_Plif/Plif_0001.b16",
+      "source_crc32": "62302d4a",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0001.png",
+      "lo": -4.81193733215332,
+      "hi": 143.02650451660156
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0001.b16",
+      "source_crc32": "62302d4a",
+      "variant": "background_only",
+      "output": "background_only_0001.png",
+      "lo": -4.7947516441345215,
+      "hi": 694.8892822265625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0002.b16",
+      "source_crc32": "63564638",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0002.png",
+      "lo": -5.292625904083252,
+      "hi": 212.5760040283203
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0002.b16",
+      "source_crc32": "63564638",
+      "variant": "background_only",
+      "output": "background_only_0002.png",
+      "lo": -6.794590473175049,
+      "hi": 706.4254760742188
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0003.b16",
+      "source_crc32": "06d76817",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0003.png",
+      "lo": -5.061159610748291,
+      "hi": 198.10211181640625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0003.b16",
+      "source_crc32": "06d76817",
+      "variant": "background_only",
+      "output": "background_only_0003.png",
+      "lo": -3.9019718170166016,
+      "hi": 963.983154296875
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0004.b16",
+      "source_crc32": "10e0ad2b",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0004.png",
+      "lo": -5.526096343994141,
+      "hi": 165.6379852294922
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0004.b16",
+      "source_crc32": "10e0ad2b",
+      "variant": "background_only",
+      "output": "background_only_0004.png",
+      "lo": -5.0566630363464355,
+      "hi": 785.285400390625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0005.b16",
+      "source_crc32": "a37d0992",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0005.png",
+      "lo": -4.058255195617676,
+      "hi": 173.22140502929688
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0005.b16",
+      "source_crc32": "a37d0992",
+      "variant": "background_only",
+      "output": "background_only_0005.png",
+      "lo": -4.043761253356934,
+      "hi": 715.1788940429688
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0006.b16",
+      "source_crc32": "aaa71b36",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0006.png",
+      "lo": -5.018837928771973,
+      "hi": 175.88323974609375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0006.b16",
+      "source_crc32": "aaa71b36",
+      "variant": "background_only",
+      "output": "background_only_0006.png",
+      "lo": -5.000912666320801,
+      "hi": 695.2989501953125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0007.b16",
+      "source_crc32": "3944b2f8",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0007.png",
+      "lo": -6.534709930419922,
+      "hi": 170.02789306640625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0007.b16",
+      "source_crc32": "3944b2f8",
+      "variant": "background_only",
+      "output": "background_only_0007.png",
+      "lo": -3.477433204650879,
+      "hi": 832.818359375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0008.b16",
+      "source_crc32": "eba79318",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0008.png",
+      "lo": -5.005283355712891,
+      "hi": 140.18641662597656
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0008.b16",
+      "source_crc32": "eba79318",
+      "variant": "background_only",
+      "output": "background_only_0008.png",
+      "lo": -4.9874067306518555,
+      "hi": 542.7789916992188
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0009.b16",
+      "source_crc32": "a647f478",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0009.png",
+      "lo": -6.015279293060303,
+      "hi": 170.6375732421875
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0009.b16",
+      "source_crc32": "a647f478",
+      "variant": "background_only",
+      "output": "background_only_0009.png",
+      "lo": -5.956336975097656,
+      "hi": 726.3062744140625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0010.b16",
+      "source_crc32": "b70881e6",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0010.png",
+      "lo": -6.069992542266846,
+      "hi": 152.5474853515625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0010.b16",
+      "source_crc32": "b70881e6",
+      "variant": "background_only",
+      "output": "background_only_0010.png",
+      "lo": -5.156304359436035,
+      "hi": 685.2880859375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0011.b16",
+      "source_crc32": "b70fb54f",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0011.png",
+      "lo": -4.255631446838379,
+      "hi": 192.66688537597656
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0011.b16",
+      "source_crc32": "b70fb54f",
+      "variant": "background_only",
+      "output": "background_only_0011.png",
+      "lo": -3.617739200592041,
+      "hi": 832.2921142578125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0012.b16",
+      "source_crc32": "aedeff4d",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0012.png",
+      "lo": -6.4988484382629395,
+      "hi": 199.9803924560547
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0012.b16",
+      "source_crc32": "aedeff4d",
+      "variant": "background_only",
+      "output": "background_only_0012.png",
+      "lo": -4.653111457824707,
+      "hi": 971.7886962890625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0013.b16",
+      "source_crc32": "b64f275d",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0013.png",
+      "lo": -6.520634651184082,
+      "hi": 158.20294189453125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0013.b16",
+      "source_crc32": "b64f275d",
+      "variant": "background_only",
+      "output": "background_only_0013.png",
+      "lo": -5.806179523468018,
+      "hi": 662.6102905273438
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0014.b16",
+      "source_crc32": "cc98196a",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0014.png",
+      "lo": -5.839954853057861,
+      "hi": 184.53271484375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0014.b16",
+      "source_crc32": "cc98196a",
+      "variant": "background_only",
+      "output": "background_only_0014.png",
+      "lo": -5.81909704208374,
+      "hi": 919.3681640625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0015.b16",
+      "source_crc32": "ca5314dc",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0015.png",
+      "lo": -3.822273015975952,
+      "hi": 269.2970886230469
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0015.b16",
+      "source_crc32": "ca5314dc",
+      "variant": "background_only",
+      "output": "background_only_0015.png",
+      "lo": -3.808621644973755,
+      "hi": 1310.385498046875
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0016.b16",
+      "source_crc32": "bc1d06db",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0016.png",
+      "lo": -5.876762390136719,
+      "hi": 160.8627166748047
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0016.b16",
+      "source_crc32": "bc1d06db",
+      "variant": "background_only",
+      "output": "background_only_0016.png",
+      "lo": -4.638044357299805,
+      "hi": 730.5144653320312
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0017.b16",
+      "source_crc32": "9d21b6b2",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0017.png",
+      "lo": -5.057009220123291,
+      "hi": 156.52708435058594
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0017.b16",
+      "source_crc32": "9d21b6b2",
+      "variant": "background_only",
+      "output": "background_only_0017.png",
+      "lo": -5.038947582244873,
+      "hi": 772.39111328125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0018.b16",
+      "source_crc32": "75782072",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0018.png",
+      "lo": -3.1093921661376953,
+      "hi": 243.04666137695312
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0018.b16",
+      "source_crc32": "75782072",
+      "variant": "background_only",
+      "output": "background_only_0018.png",
+      "lo": -3.0982868671417236,
+      "hi": 864.7915649414062
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0019.b16",
+      "source_crc32": "68f1f5a4",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0019.png",
+      "lo": -2.9069628715515137,
+      "hi": 204.6748504638672
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0019.b16",
+      "source_crc32": "68f1f5a4",
+      "variant": "background_only",
+      "output": "background_only_0019.png",
+      "lo": -2.896580457687378,
+      "hi": 935.0432739257812
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0020.b16",
+      "source_crc32": "559a5837",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0020.png",
+      "lo": -2.774900197982788,
+      "hi": 232.9716339111328
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0020.b16",
+      "source_crc32": "559a5837",
+      "variant": "background_only",
+      "output": "background_only_0020.png",
+      "lo": -2.764989137649536,
+      "hi": 1032.8585205078125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0021.b16",
+      "source_crc32": "1a3b7051",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0021.png",
+      "lo": -4.773523330688477,
+      "hi": 141.7563934326172
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0021.b16",
+      "source_crc32": "1a3b7051",
+      "variant": "background_only",
+      "output": "background_only_0021.png",
+      "lo": -14.484245300292969,
+      "hi": 607.0444946289062
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0022.b16",
+      "source_crc32": "3f29b5ea",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0022.png",
+      "lo": -5.547329902648926,
+      "hi": 165.5076446533203
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0022.b16",
+      "source_crc32": "3f29b5ea",
+      "variant": "background_only",
+      "output": "background_only_0022.png",
+      "lo": -3.7146687507629395,
+      "hi": 804.1259155273438
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0023.b16",
+      "source_crc32": "04afe513",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0023.png",
+      "lo": -4.802549362182617,
+      "hi": 184.28448486328125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0023.b16",
+      "source_crc32": "04afe513",
+      "variant": "background_only",
+      "output": "background_only_0023.png",
+      "lo": -4.785396099090576,
+      "hi": 844.9889526367188
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0024.b16",
+      "source_crc32": "1d566fb7",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0024.png",
+      "lo": -4.093532562255859,
+      "hi": 196.4515380859375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0024.b16",
+      "source_crc32": "1d566fb7",
+      "variant": "background_only",
+      "output": "background_only_0024.png",
+      "lo": -4.067387104034424,
+      "hi": 914.7483520507812
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0025.b16",
+      "source_crc32": "1656505a",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0025.png",
+      "lo": -6.936634540557861,
+      "hi": 145.0940704345703
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0025.b16",
+      "source_crc32": "1656505a",
+      "variant": "background_only",
+      "output": "background_only_0025.png",
+      "lo": -17.044872283935547,
+      "hi": 610.4281005859375
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0026.b16",
+      "source_crc32": "14074641",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0026.png",
+      "lo": -5.7185540199279785,
+      "hi": 192.0430450439453
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0026.b16",
+      "source_crc32": "14074641",
+      "variant": "background_only",
+      "output": "background_only_0026.png",
+      "lo": -7.840398788452148,
+      "hi": 956.7857055664062
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0027.b16",
+      "source_crc32": "82e5070e",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0027.png",
+      "lo": -5.472717761993408,
+      "hi": 179.18955993652344
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0027.b16",
+      "source_crc32": "82e5070e",
+      "variant": "background_only",
+      "output": "background_only_0027.png",
+      "lo": -5.453171253204346,
+      "hi": 841.4727783203125
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0028.b16",
+      "source_crc32": "1a365772",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0028.png",
+      "lo": -5.3179850578308105,
+      "hi": 198.15347290039062
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0028.b16",
+      "source_crc32": "1a365772",
+      "variant": "background_only",
+      "output": "background_only_0028.png",
+      "lo": -3.5370705127716064,
+      "hi": 832.0478515625
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0029.b16",
+      "source_crc32": "f5475a40",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0029.png",
+      "lo": -5.501999378204346,
+      "hi": 177.9374542236328
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0029.b16",
+      "source_crc32": "f5475a40",
+      "variant": "background_only",
+      "output": "background_only_0029.png",
+      "lo": -3.5088887214660645,
+      "hi": 722.0496215820312
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0030.b16",
+      "source_crc32": "15023799",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0030.png",
+      "lo": -3.2253332138061523,
+      "hi": 261.9861755371094
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0030.b16",
+      "source_crc32": "15023799",
+      "variant": "background_only",
+      "output": "background_only_0030.png",
+      "lo": -5.184508323669434,
+      "hi": 938.3104248046875
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0031.b16",
+      "source_crc32": "f74351f6",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0031.png",
+      "lo": -5.058372974395752,
+      "hi": 164.08206176757812
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0031.b16",
+      "source_crc32": "f74351f6",
+      "variant": "background_only",
+      "output": "background_only_0031.png",
+      "lo": -4.543524265289307,
+      "hi": 721.8406982421875
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0032.b16",
+      "source_crc32": "c545e3bb",
+      "variant": "empirical_row_gain",
+      "output": "empirical_row_gain_0032.png",
+      "lo": -5.90288782119751,
+      "hi": 170.3320770263672
+    },
+    {
+      "member": "EXP_1_Plif/Plif_0032.b16",
+      "source_crc32": "c545e3bb",
+      "variant": "background_only",
+      "output": "background_only_0032.png",
+      "lo": -4.360409259796143,
+      "hi": 848.6185913085938
+    }
+  ]
+}

@@ -8,3 +8,7 @@ EXP_1_35_Bkg.zip
 blastnet_phi05.zip
 psi/processed/EXP_*.zip
 dns_full/BLASTNet_phi05_15_alan_merkez_kesitler.npz
+
+psi/release_processed_v2/
+psi/plif_ranges.json
+psi/.range_*.header
