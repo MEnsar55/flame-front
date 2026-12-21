@@ -1,0 +1,53 @@
+name: Correct Phase 1 v2 release metadata once
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fix-phase1-release-metadata.yml']
+permissions:
+  contents: read
+jobs:
+  correct-metadata:
+    if: github.repository == 'MEnsar55/flame-front' && github.event.before == '5e7525bf49a7c94ec8fc2e8e8cd7b29c7cb04818' && github.run_attempt == 1
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify and prepare metadata only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p old corrected
+          gh api repos/MEnsar55/flame-front/releases/tags/phase1-data-v2 > before.json
+          gh release download phase1-data-v2 --pattern file_inventory.csv --pattern PSI_v2_validation.zip --dir old
+          python3 scripts/fix_release_metadata.py before.json old corrected
+      - name: Replace only the two metadata assets and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in file_inventory.csv PSI_v2_validation.zip; do
+            ok=0
+            for attempt in 1 2 3; do
+              if gh release upload phase1-data-v2 "corrected/$name" --clobber; then
+                ok=1
+                break
+              fi
+              sleep 5
+            done
+            if [ "$ok" -ne 1 ]; then
+              # Restore this original metadata asset if upload could not complete.
+              gh release upload phase1-data-v2 "old/$name" --clobber
+              exit 1
+            fi
+          done
+          gh api repos/MEnsar55/flame-front/releases/tags/phase1-data-v2 > after.json
+          python3 scripts/fix_release_metadata.py before.json old corrected --after after.json
+          mkdir downloaded
+          gh release download phase1-data-v2 --pattern file_inventory.csv --pattern PSI_v2_validation.zip --dir downloaded
+          cmp corrected/file_inventory.csv downloaded/file_inventory.csv
+          cmp corrected/PSI_v2_validation.zip downloaded/PSI_v2_validation.zip
