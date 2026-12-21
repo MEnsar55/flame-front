@@ -1,0 +1,84 @@
+name: Publish verified PSI geometry revision
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-phase1-data-v2.yml']
+permissions:
+  contents: read
+concurrency:
+  group: phase1-data-v2-release
+  cancel-in-progress: false
+jobs:
+  produce-and-publish:
+    # One approved initial push only; no scheduled or manual reruns.
+    if: github.repository == 'MEnsar55/flame-front' && github.event.before == '91a6328e183361173768ad619a95448ae3c7a856' && github.run_attempt == 1
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Test and rebuild from verified original PSI data
+        working-directory: psi
+        run: |
+          set -euo pipefail
+          python -m pip install numpy==2.3.5 Pillow==13.0.0
+          python test_psi_geometry_v2.py
+          python download_zenodo_plif.py || PSI_PLIF_URL="https://zenodo.org/records/19232160/files/EXP_1_35_Plif.zip?download=1" python download_zenodo_plif.py
+          python psi_geometry_v2.py process EXP_1_35_Plif.zip psi_background_means.npz Exp_conditions_database.csv release_processed_v2 --jobs 4
+          python psi_geometry_v2.py validate release_processed_v2
+          python - <<'PY'
+          import json
+          q=json.load(open('release_processed_v2/quality_checks.json'))
+          assert q['experiments']==34 and q['raw_frame_count']==24400 and q['png_count']==48800
+          assert q['all_png_crc_mode_size_ok'] and q['all_output_nominal_square_pixels']
+          assert q['primary_variant']=='empirical_row_gain' and q['control_variant']=='background_only'
+          assert not q['independent_optical_calibration'] and not q['exact_published_roi_recovered']
+          PY
+      - name: Retrieve unchanged verified BLASTNet center-plane asset
+        run: |
+          set -euo pipefail
+          curl -fL --retry 4 --retry-all-errors -o BLASTNet_phi05_15_alan_merkez_kesitler.npz 'https://github.com/MEnsar55/flame-front/releases/download/phase1-data/BLASTNet_phi05_15_alan_merkez_kesitler.npz'
+          echo 'e3f943ce736c90132ad2927cf57491d870a9c82b2b012a23439a61210b236fce  BLASTNet_phi05_15_alan_merkez_kesitler.npz' | sha256sum -c -
+      - name: Upload new draft, verify remote ZIP sizes and digests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view phase1-data-v2 >/dev/null 2>&1; then
+            echo "Release already exists; refusing to alter it."
+            exit 1
+          fi
+          gh release create phase1-data-v2 --draft --target "$GITHUB_SHA" --title "Phase 1 data, square-pixel PSI revision" --notes "Geometry-preserving PSI revision: 34 experiments, 24,400 pairs, 48,800 validated images. Primary: empirical illumination correction; control: background-only with matching geometry. The original optical calibration and exact physical ROI are unavailable. This release supersedes v1's stretched PSI images. BLASTNet center-plane data is copied unchanged from v1. See DATA_LICENSES.md and the verification reports."
+          gh release upload phase1-data-v2 psi/release_processed_v2/EXP_*.zip BLASTNet_phi05_15_alan_merkez_kesitler.npz DATA_LICENSES.md
+          rid=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | select(.tag_name=="phase1-data-v2") | .id')
+          test -n "$rid"
+          gh api "repos/$GITHUB_REPOSITORY/releases/$rid/assets?per_page=100" > /tmp/v2-assets.json
+          mkdir -p psi/release_processed_v2/published
+          python psi/verify_release_inventory.py psi/release_processed_v2/file_inventory.csv /tmp/v2-assets.json psi/release_processed_v2/published
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          p=Path('psi/release_processed_v2')
+          with zipfile.ZipFile(p/'published'/'PSI_v2_validation.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for n in ('audit.json','manifest.csv','image_geometry.csv','quality_checks.json'):
+                  z.write(p/n,n)
+              for n in ('file_inventory.csv','PSI_REPORT_EN.md','PSI_RAPOR_TR.md'):
+                  z.write(p/'published'/n,n)
+          PY
+          gh release upload phase1-data-v2 psi/release_processed_v2/published/file_inventory.csv psi/release_processed_v2/published/PSI_v2_validation.zip psi/release_processed_v2/published/PSI_REPORT_EN.md psi/release_processed_v2/published/PSI_RAPOR_TR.md psi/release_processed_v2/image_geometry.csv psi/release_processed_v2/quality_checks.json
+          gh api "repos/$GITHUB_REPOSITORY/releases/$rid/assets?per_page=100" > /tmp/v2-final-assets.json
+          python - <<'PY'
+          import json
+          assets={x['name']:x for x in json.load(open('/tmp/v2-final-assets.json'))}
+          expected={f'EXP_{i:02}.zip' for i in range(1,36) if i!=17}|{'BLASTNet_phi05_15_alan_merkez_kesitler.npz','DATA_LICENSES.md','file_inventory.csv','PSI_v2_validation.zip','PSI_REPORT_EN.md','PSI_RAPOR_TR.md','image_geometry.csv','quality_checks.json'}
+          assert set(assets)==expected
+          assert all(x['size']>0 and x['digest'].startswith('sha256:') for x in assets.values())
+          assert assets['BLASTNet_phi05_15_alan_merkez_kesitler.npz']['digest']=='sha256:e3f943ce736c90132ad2927cf57491d870a9c82b2b012a23439a61210b236fce'
+          PY
+          gh release edit phase1-data-v2 --draft=false
